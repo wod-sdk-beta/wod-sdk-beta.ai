@@ -718,7 +718,7 @@ internal sealed class ModuleEvalsBroker(
         score.RatedBy = string.IsNullOrWhiteSpace(rating.By) ? null : rating.By.Trim();
         await db.SaveChangesAsync(cancellationToken);
 
-        var row = await db.EvalReportRows.AsNoTracking().FirstAsync(entity => entity.RunId == rating.RunId && entity.ItemId == rating.ItemId, cancellationToken);
+        var row = await db.EvalReports.AsNoTracking().FirstAsync(entity => entity.RunId == rating.RunId && entity.ItemId == rating.ItemId, cancellationToken);
         return Result<EvalItemResult>.Ok(AiModels.ToResult(row, withAnswer: true));
     }
 
@@ -741,7 +741,7 @@ internal sealed class ModuleEvalsBroker(
 
         var runRows = await runs.OrderBy(entity => entity.StartedAt).ThenBy(entity => entity.Id).ToListAsync(cancellationToken);
         var runKeys = runRows.Select(entity => entity.Id).ToArray();
-        var rows = await db.EvalReportRows.AsNoTracking().Where(entity => runKeys.Contains(entity.RunId)).ToListAsync(cancellationToken);
+        var rows = await db.EvalReports.AsNoTracking().Where(entity => runKeys.Contains(entity.RunId)).ToListAsync(cancellationToken);
         var byRun = rows.ToLookup(row => row.RunId);
 
         var summaries = new List<EvalRunSummary>();

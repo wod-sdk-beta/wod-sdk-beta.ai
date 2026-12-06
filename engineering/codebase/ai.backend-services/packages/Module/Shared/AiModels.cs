@@ -168,7 +168,7 @@ internal static class AiModels
     /// <summary>Maps a report row to an item result.</summary>
     /// <param name="row">The row.</param>
     /// <param name="withAnswer">Whether to carry the scored answer fields.</param>
-    public static EvalItemResult ToResult(EvalReportRow row, bool withAnswer) => new()
+    public static EvalItemResult ToResult(EvalReportEntity row, bool withAnswer) => new()
     {
         RunId = row.RunId,
         ItemId = row.ItemId,

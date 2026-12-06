@@ -25,7 +25,7 @@ internal sealed class AiDbContext(DbContextOptions<AiDbContext> options) : AppDb
     public DbSet<EvalBatchEntity> EvalBatches => Set<EvalBatchEntity>();
     public DbSet<EvalBatchItemEntity> EvalBatchItems => Set<EvalBatchItemEntity>();
     public DbSet<EvalScoreEntity> EvalScores => Set<EvalScoreEntity>();
-    public DbSet<EvalReportRow> EvalReportRows => Set<EvalReportRow>();
+    public DbSet<EvalReportEntity> EvalReports => Set<EvalReportEntity>();
 
     /// <inheritdoc />
     protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -139,7 +139,7 @@ internal sealed class AiDbContext(DbContextOptions<AiDbContext> options) : AppDb
         score.Property(row => row.RatedBy).HasMaxLength(256);
         score.Property(row => row.Expected).HasColumnType("jsonb");
 
-        var report = modelBuilder.Entity<EvalReportRow>();
+        var report = modelBuilder.Entity<EvalReportEntity>();
         report.ToView("ai_eval_report_rows");
         report.HasNoKey();
         report.Property(row => row.Expected).HasColumnType("jsonb");

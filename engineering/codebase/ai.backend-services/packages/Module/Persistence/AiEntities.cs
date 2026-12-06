@@ -204,7 +204,7 @@ internal sealed class EvalScoreEntity
 }
 
 /// <summary>Maps a row of the <c>ai_eval_report_rows</c> view: one item in one run, joined with its run, item and inference.</summary>
-internal sealed class EvalReportRow
+internal sealed class EvalReportEntity
 {
     public string SetKey { get; set; } = string.Empty;
     public Guid RunId { get; set; }
