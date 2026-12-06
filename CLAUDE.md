@@ -47,7 +47,7 @@ engineering/             ← the HOW
 - The store is PostgreSQL. Schema changes are `packages/Module/Migrations/NNN-name/{Apply,Rollback}.sql` pairs of the
   module's named set `ai` (schema `ai`); never edit an applied one. A deploy applies them with the image's
   `migrate` verb before the release serves; only a local run applies them at boot.
-- The backend build runs the frontend build (`BuildSpa`), so it needs Node and pnpm; every tier but unit needs Docker
+- The backend build runs the frontend build (`BuildSpa`), so it needs Node and pnpm; every tier but architecture and unit needs Docker
   (PostgreSQL through Testcontainers).
 - Repository creation, GitHub settings, rollout state and hand steps: `engineering/development/development.md`
   § Repository.

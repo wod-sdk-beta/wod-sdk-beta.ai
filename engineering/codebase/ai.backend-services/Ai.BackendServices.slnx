@@ -11,6 +11,7 @@
     <Project Path="service/Ai.Api/Ai.Api.csproj" />
   </Folder>
   <Folder Name="/Tests/">
+    <Project Path="tests/Ai.Tests.Architecture/Ai.Tests.Architecture.csproj" />
     <Project Path="tests/Ai.Tests.Conformance/Ai.Tests.Conformance.csproj" />
     <Project Path="tests/Ai.Tests.E2E/Ai.Tests.E2E.csproj" />
     <Project Path="tests/Ai.Tests.Integration/Ai.Tests.Integration.csproj" />

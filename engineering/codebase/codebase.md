@@ -21,7 +21,7 @@ The code lives in `ai.backend-services/` (.NET) and `ai.frontend-services/` (Vue
   authentication and authorization, Identity's token check (`Ai:Auth`), the API (`AddAiApi`/`MapAiApi`, `Ai:Api`), the
   eval worker (`Ai:Worker`), `SystemController` and the pages in `wwwroot/` (filled by the `BuildSpa` target;
   `-p:BuildSpa=false` skips it). A `UserSecretsId` keeps provider keys out of the tree on the local bench.
-- Tests: `Unit` (rendering, hashing, resolution, schema check, scoring, prices, sampling, scope grants, report formats,
+- Tests: `Architecture` (the kit's entity naming rules over the module and `AiDbContext`, no I/O), `Unit` (rendering, hashing, resolution, schema check, scoring, prices, sampling, scope grants, report formats,
   the client's wire, image limits and the image loader over a stub handler), `Providers` (the provider package through
   fake clients and stub HTTP, no network — each kind's image block on the wire), `Integration` (the module over
   PostgreSQL with the scripted caller: the queue, worker, pins, cancel, orphans, data scopes, and images through a
@@ -29,7 +29,7 @@ The code lives in `ai.backend-services/` (.NET) and `ai.frontend-services/` (Vue
   verbs in process over PostgreSQL; a run fetching a poster the test host serves), `Conformance`
   (`PromptsBrokerConformance` and `EvalsBrokerConformance` against the module and against the client over the host),
   `Migrations` (apply, Apply → Rollback → Apply, the be sdk lint, idempotency, the upgrades from `003` and `005`, an
-  invalid index's rebuild). All but `Unit` and `Providers` need Docker. Run them with `dotnet test Ai.BackendServices.slnx`.
+  invalid index's rebuild). All but `Architecture`, `Unit` and `Providers` need Docker. Run them with `dotnet test Ai.BackendServices.slnx`.
 
 ## Frontend
 

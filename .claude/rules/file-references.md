@@ -44,7 +44,7 @@
 | `packages/Client` | Forms 2/3: `AddAiClient()` and the five HTTP brokers over the API |
 | `packages/Testing` | `ScriptedAiModelCaller`, `PromptsBrokerConformance` and `EvalsBrokerConformance` |
 | `service/Ai.Api` | the deployable host: the module, the API with Identity's token check, the eval worker, the `ai …` operator verbs (the eval bench), status, the console |
-| `tests/Ai.Tests.{Unit,Providers,Integration,E2E,Conformance,Migrations}` | the test tiers |
+| `tests/Ai.Tests.{Architecture,Unit,Providers,Integration,E2E,Conformance,Migrations}` | the test tiers |
 
 ### `codebase/ai.frontend-services/`
 | Project | What it is |

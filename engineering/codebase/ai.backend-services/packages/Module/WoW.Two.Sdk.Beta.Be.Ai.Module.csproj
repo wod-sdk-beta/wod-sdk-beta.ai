@@ -33,6 +33,7 @@
     <InternalsVisibleTo Include="Ai.Tests.Unit" />
     <InternalsVisibleTo Include="Ai.Tests.Integration" />
     <InternalsVisibleTo Include="Ai.Tests.Migrations" />
+    <InternalsVisibleTo Include="Ai.Tests.Architecture" />
   </ItemGroup>
 
 </Project>

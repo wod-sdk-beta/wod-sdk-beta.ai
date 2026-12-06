@@ -77,7 +77,7 @@ cd engineering/codebase/ai.frontend-services && pnpm install --frozen-lockfile &
 ## Test it
 
 ```bash
-# Backend: unit, providers, integration, E2E, conformance and migrations tiers; all but unit and providers run PostgreSQL in Docker
+# Backend: architecture, unit, providers, integration, E2E, conformance and migrations tiers; all but architecture, unit and providers run PostgreSQL in Docker
 # (Testcontainers), and the build also builds the frontend workspace, so Node and pnpm are required
 cd engineering/codebase/ai.backend-services && dotnet test Ai.BackendServices.slnx
 
