@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Badge, BadgeVariant, Card } from '@wow-two-beta/fe/presentation/display';
+import { InertPill, InertPillVariant, Card } from '@wod-beta/fe/presentation/display';
 import type { AiOutcome, EvalReportModel } from '../contracts';
 import { formatLatency, formatMicroUsd } from '../kit';
 
@@ -12,7 +12,7 @@ defineProps<{
 }>();
 
 const percent = (value: number) => `${(value * 100).toFixed(1)}%`;
-const outcomeVariant = (outcome: AiOutcome) => (outcome === 'succeeded' ? BadgeVariant.Success : BadgeVariant.Danger);
+const outcomeVariant = (outcome: AiOutcome) => (outcome === 'succeeded' ? InertPillVariant.Success : InertPillVariant.Danger);
 </script>
 
 <template>
@@ -83,7 +83,7 @@ const outcomeVariant = (outcome: AiOutcome) => (outcome === 'succeeded' ? BadgeV
             <td class="pr-4">{{ formatMicroUsd(item.costMicroUsd) }}</td>
             <td class="pr-4">{{ formatLatency(item.latencyMs) }}</td>
             <td class="pr-4">
-              <Badge :variant="outcomeVariant(item.outcome)">{{ item.outcome }}</Badge>
+              <InertPill :variant="outcomeVariant(item.outcome)">{{ item.outcome }}</InertPill>
             </td>
             <td>{{ item.rating ?? '-' }}</td>
           </tr>

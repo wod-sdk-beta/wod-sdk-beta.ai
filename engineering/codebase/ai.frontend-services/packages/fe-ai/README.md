@@ -4,7 +4,7 @@ The Ai domain's UI package: the TypeScript mirror of the AI contract, small form
 report screen. It fetches nothing; a console or product passes it the data.
 
 ```bash
-pnpm add @wod-beta/fe-ai @wow-two-beta/fe vue
+pnpm add @wod-beta/fe-ai @wod-beta/fe vue
 ```
 
 ```ts

@@ -1,4 +1,4 @@
-import { createAppRouter, lazyRoute, RouterHistoryMode, type RouteConfig } from '@wow-two-beta/fe/router';
+import { createAppRouter, lazyRoute, RouterHistoryMode, type RouteConfig } from '@wod-beta/fe/router';
 
 /** Holds the route table: the console at the root; a route per hosted page is added here when one exists. */
 export const routes: RouteConfig = [

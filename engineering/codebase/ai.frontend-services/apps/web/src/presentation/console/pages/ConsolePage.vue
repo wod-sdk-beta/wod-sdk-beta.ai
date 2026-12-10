@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Badge } from '@wow-two-beta/fe/presentation/display';
+import { InertPill } from '@wod-beta/fe/presentation/display';
 import { useSystemStatus } from '../../../application/system/UseSystemStatus';
 
 /** Renders the console: the running app and API versions. */
@@ -14,10 +14,10 @@ const { status } = useSystemStatus();
     <header class="flex flex-wrap items-center gap-3">
       <h1 class="text-3xl font-semibold">Ai console</h1>
       <div class="contents" aria-label="App version">
-        <Badge>app {{ appVersion }}</Badge>
+        <InertPill>app {{ appVersion }}</InertPill>
       </div>
       <div v-if="status" class="contents" aria-label="API version">
-        <Badge>api {{ status.version }}</Badge>
+        <InertPill>api {{ status.version }}</InertPill>
       </div>
     </header>
   </main>

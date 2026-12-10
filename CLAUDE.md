@@ -42,7 +42,7 @@ engineering/             ← the HOW
 - Management screens ship in `fe-ai`'s `./admin` export; `apps/web`'s console composes them and builds none itself.
 - Package versions come from tags (`be-v*` NuGet, `fe-v*` npm) in `publish-packages.yml`; never commit a version,
   never create a GitHub Release for a package tag. The image version comes from the version track (`v*`).
-- Core is pinned (`BackendSdkVersion`, the exact `@wow-two-beta/fe`); a needed core change goes to core first, then the
+- Core is pinned (`BackendSdkVersion`, the exact `@wod-beta/fe`); a needed core change goes to core first, then the
   pin moves here. `core-latest.yml` tests the newest core nightly; a red run is a fix here, not a gate.
 - The store is PostgreSQL. Schema changes are `packages/Module/Migrations/NNN-name/{Apply,Rollback}.sql` pairs of the
   module's named set `ai` (schema `ai`); never edit an applied one. A deploy applies them with the image's
