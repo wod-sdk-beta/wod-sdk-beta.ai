@@ -9,7 +9,7 @@ public sealed record PromptParameters
     /// <summary>Gets the most output tokens; none takes the module's default.</summary>
     public int? MaxOutputTokens { get; init; }
 
-    /// <summary>Gets the reasoning effort, <c>none</c>, <c>low</c>, <c>medium</c> or <c>high</c>; none leaves the provider's default.</summary>
+    /// <summary>Gets the reasoning effort: <c>none</c>, <c>low</c>, <c>medium</c>, <c>high</c> or Anthropic <c>xhigh</c>. Null uses the provider default.</summary>
     public string? Effort { get; init; }
 
     /// <summary>Gets the most images the prompt sends with its user message, 0 to <see cref="AiConstants.MaxImages"/>; none

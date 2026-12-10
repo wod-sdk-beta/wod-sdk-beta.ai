@@ -66,6 +66,19 @@ public sealed class AiProviderWireTests
         body["output_config"]?["effort"]?.GetValue<string>().Should().Be(outputEffort);
     }
 
+    [Fact]
+    public async Task Anthropic_ShouldSendXHighEffortTogetherWithStructuredOutput()
+    {
+        var handler = new StubHandler(HttpStatusCode.OK, AnthropicAnswer);
+
+        await Callers.Wire(handler).CallAsync(Request("anthropic", "claude-sonnet-5-5") with { Effort = "xhigh", JsonSchema = Schema });
+
+        var body = JsonNode.Parse(handler.LastBody!)!;
+        body["thinking"]!["type"]!.GetValue<string>().Should().Be("adaptive");
+        body["output_config"]!["effort"]!.GetValue<string>().Should().Be("xhigh");
+        body["output_config"]!["format"]!["type"]!.GetValue<string>().Should().Be("json_schema");
+    }
+
     /// <summary>What Sonnet 5.5 answered on 2026-11-18 to <c>thinking: disabled</c>: a model that always thinks.</summary>
     private const string BetweenToolsRefusal = """
         {"type":"error","error":{"type":"invalid_request_error","message":"To turn thinking off on this model, send \"thinking\": {\"type\": \"between_tools\"} instead of {\"type\": \"disabled\"}. The model does not think before responding."}}

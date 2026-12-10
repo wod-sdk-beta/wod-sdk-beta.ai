@@ -249,7 +249,21 @@ internal sealed class AiModelCaller(IOptions<AiProvidersOptions> options, IAiCha
 
         if (!string.IsNullOrWhiteSpace(request.Effort))
         {
-            ReasoningEffort? effort = request.Effort.Trim().ToLowerInvariant() switch
+            var requestedEffort = request.Effort.Trim().ToLowerInvariant();
+            if (requestedEffort == "xhigh" && kind == AiProviderKinds.Anthropic)
+            {
+                chatOptions.RawRepresentationFactory = _ => new MessageCreateParams
+                {
+                    MaxTokens = request.MaxOutputTokens,
+                    Messages = [],
+                    Model = request.Model.Model,
+                    Thinking = new ThinkingConfigAdaptive(),
+                    OutputConfig = new OutputConfig { Effort = Effort.Xhigh },
+                };
+                return true;
+            }
+
+            ReasoningEffort? effort = requestedEffort switch
             {
                 "none" => ReasoningEffort.None,
                 "low" => ReasoningEffort.Low,
@@ -259,7 +273,7 @@ internal sealed class AiModelCaller(IOptions<AiProvidersOptions> options, IAiCha
             };
             if (effort is null)
             {
-                problem = $"The effort '{request.Effort}' is not none, low, medium or high.";
+                problem = $"Provider kind '{kind}' does not support the effort '{request.Effort}'.";
                 return false;
             }
             chatOptions.Reasoning = new ReasoningOptions { Effort = effort };

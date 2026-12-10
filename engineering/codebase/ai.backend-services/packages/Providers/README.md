@@ -72,7 +72,8 @@ services.AddAiProviders(configuration).AddAiChatClient("ollama", "llama3.2");
   `JsonSchema` as a JSON-schema response format (Anthropic `output_config.format`, OpenAI `response_format`, Ollama
   `format`); `Effort` `none|low|medium|high` as `ChatOptions.Reasoning` (Anthropic: `none` disables thinking, the rest
   turn on adaptive thinking at that effort; OpenAI: `reasoning_effort`; Ollama: `think`). Leave `Effort` empty for a
-  model without reasoning. `CacheSystem` marks Anthropic's system block `cache_control: ephemeral`.
+  model without reasoning. Anthropic also accepts `xhigh` on models that support it, with adaptive thinking.
+  `CacheSystem` marks Anthropic's system block `cache_control: ephemeral`.
 - **Thinking off on Anthropic:** `none` sends `thinking: {"type":"disabled"}`. A model that always thinks (Sonnet 5.5)
   answers 400 naming `between_tools`; the same attempt then goes again once with `{"type":"between_tools"}`, and the
   caller sends that first for the model from then on. No other effort sends it. One call reports both attempts'

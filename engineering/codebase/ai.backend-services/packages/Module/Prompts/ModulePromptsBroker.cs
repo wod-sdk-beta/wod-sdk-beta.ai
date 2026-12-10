@@ -15,7 +15,7 @@ namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
 internal sealed class ModulePromptsBroker(AiDbContext db, TimeProvider time) : IPromptsBroker
 {
     /// <summary>Holds the efforts a prompt may name.</summary>
-    private static readonly string[] Efforts = ["none", "low", "medium", "high"];
+    private static readonly string[] Efforts = ["none", "low", "medium", "high", "xhigh"];
 
     /// <summary>Holds how often a versioned save retries when another save took its version first.</summary>
     private const int VersionRetries = 3;
