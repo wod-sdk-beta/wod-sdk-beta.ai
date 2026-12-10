@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents an eval set's report: runs joined with their scores, inferences and prices.</summary>
 public sealed record EvalReportModel

@@ -1,8 +1,8 @@
 using System.Collections.Concurrent;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Testing.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Testing.Providers;
 
 /// <summary>Stands in for the providers in a consumer's tests: answers each call from a queue of scripted results, or from
 /// a function, and records every request.</summary>

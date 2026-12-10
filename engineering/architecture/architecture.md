@@ -1,4 +1,4 @@
-# wow-two-sdk-beta.ai — Architecture
+# wod-sdk-beta.ai — Architecture
 
 *Last updated: 2026-11-18*
 

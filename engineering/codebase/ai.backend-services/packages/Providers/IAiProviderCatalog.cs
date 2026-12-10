@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Describes the named providers: which are configured, and which models each one serves right now.</summary>
 /// <remarks>Never reveals a key: a provider reads as its name, kind, whether it is configured and its base URL's host.</remarks>

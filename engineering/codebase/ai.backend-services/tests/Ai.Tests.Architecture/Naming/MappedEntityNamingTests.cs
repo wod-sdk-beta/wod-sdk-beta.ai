@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Testing.Data.Architecture;
+using WoD.Sdk.Beta.Be.Ai.Module.Persistence;
+using WoD.Sdk.Beta.Be.Testing.Data.Architecture;
 
 namespace Ai.Tests.Architecture.Naming;
 

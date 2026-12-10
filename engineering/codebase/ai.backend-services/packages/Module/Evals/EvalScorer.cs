@@ -1,7 +1,7 @@
 using System.Text;
 using System.Text.Json;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Evals;
 
 /// <summary>Scores one answer against an item's expected answer: the set's score fields (or every field the expected
 /// answer names) compared as text, case-insensitively.</summary>
@@ -31,7 +31,7 @@ internal static class EvalScorer
 
         var misses = new List<string>();
         using var buffer = new MemoryStream();
-        using (var writer = new Utf8JsonWriter(buffer, WoW.Two.Sdk.Beta.Be.Ai.Module.Shared.AiJson.WriterOptions))
+        using (var writer = new Utf8JsonWriter(buffer, WoD.Sdk.Beta.Be.Ai.Module.Shared.AiJson.WriterOptions))
         {
             writer.WriteStartObject();
             foreach (var field in fields)

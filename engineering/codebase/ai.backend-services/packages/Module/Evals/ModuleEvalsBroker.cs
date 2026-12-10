@@ -2,19 +2,19 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
 using Npgsql;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Images;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Runs;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai.Module.Images;
+using WoD.Sdk.Beta.Be.Ai.Module.Persistence;
+using WoD.Sdk.Beta.Be.Ai.Module.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Module.Runs;
+using WoD.Sdk.Beta.Be.Ai.Module.Shared;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Evals;
 
 /// <summary>Integrates evals in process: sets and their frozen items, batches that pin a sample and its scoring, runs that
 /// send the pinned items through the runner on one model with one pinned prompt (now, or queued for a worker), scores,

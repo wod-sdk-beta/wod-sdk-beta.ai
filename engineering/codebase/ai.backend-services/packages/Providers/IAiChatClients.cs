@@ -1,6 +1,6 @@
 using Microsoft.Extensions.AI;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Hands out the configured providers' chat clients, one per provider and model, wrapped with OpenTelemetry.</summary>
 public interface IAiChatClients

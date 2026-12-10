@@ -2,15 +2,15 @@ using System.Net;
 using System.Text;
 using AwesomeAssertions;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai;
-using WoW.Two.Sdk.Beta.Be.Ai.Client;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Inferences;
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai;
+using WoD.Sdk.Beta.Be.Ai.Client;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai.Inferences;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
 namespace Ai.Tests.Unit.Client;
 

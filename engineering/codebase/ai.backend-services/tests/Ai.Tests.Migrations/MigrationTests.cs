@@ -1,8 +1,8 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Data.Migrations.Bespoke;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Ai.Module;
-using WoW.Two.Sdk.Beta.Be.Testing.Data.Migrations;
+using WoD.Sdk.Beta.Be.Data.Migrations.Bespoke;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Module;
+using WoD.Sdk.Beta.Be.Testing.Data.Migrations;
 
 namespace Ai.Tests.Migrations;
 

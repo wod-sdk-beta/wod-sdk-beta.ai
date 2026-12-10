@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Prompts;
 
 /// <summary>Represents the call parameters a prompt row carries with its text.</summary>
 public sealed record PromptParameters

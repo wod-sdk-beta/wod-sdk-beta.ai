@@ -1,7 +1,7 @@
 using AwesomeAssertions;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Client;
+using WoD.Sdk.Beta.Be.Ai.Client;
 
 namespace Ai.Tests.Unit.Client;
 

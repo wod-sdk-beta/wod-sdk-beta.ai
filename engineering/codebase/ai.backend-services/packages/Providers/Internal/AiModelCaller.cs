@@ -5,9 +5,9 @@ using System.Text.Json;
 using Anthropic.Models.Messages;
 using Microsoft.Extensions.AI;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Calls a model once through its provider's chat client and reports text or a classified error, with usage
 /// and latency either way.</summary>

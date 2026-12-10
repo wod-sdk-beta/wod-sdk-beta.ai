@@ -1,10 +1,10 @@
 using System.Globalization;
 using System.Text;
 using System.Text.Json;
-using WoW.Two.Sdk.Beta.Be.Ai;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai;
+using WoD.Sdk.Beta.Be.Ai.Evals;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Reports;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Reports;
 
 /// <summary>Writes an eval report as a Markdown table for chat or as CSV for a spreadsheet; both name each run's status
 /// and pinned prompt hash, keep new spend apart from cached cost, and mark unpriced items, so a cost of 0 never reads as

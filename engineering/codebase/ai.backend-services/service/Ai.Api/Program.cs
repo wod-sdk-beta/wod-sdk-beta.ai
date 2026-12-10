@@ -1,5 +1,5 @@
 using Ai.Api.Configurations;
-using WoW.Two.Sdk.Beta.Be.Meta;
+using WoD.Sdk.Beta.Be.Meta;
 
 // Answer a verb, or build, configure and serve the host. The `ai` operator verbs (use cases, prompts, labels, prices,
 // runs, the inference log and evals) run before any host boots, over the configuration and the database only; `migrate`

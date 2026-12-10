@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Represents one model attempt: rendered messages, the images sent with the user message, the answer's schema
 /// and the call parameters.</summary>

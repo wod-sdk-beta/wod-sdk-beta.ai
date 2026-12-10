@@ -2,11 +2,11 @@ using Ai.Tests.Integration.Infrastructure;
 using AwesomeAssertions;
 using Dapper;
 using Npgsql;
-using WoW.Two.Sdk.Beta.Be.Ai;
-using WoW.Two.Sdk.Beta.Be.Ai.Module;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Testing.Data.Migrations;
+using WoD.Sdk.Beta.Be.Ai;
+using WoD.Sdk.Beta.Be.Ai.Module;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Testing.Data.Migrations;
 
 namespace Ai.Tests.Integration.Prompts;
 
@@ -73,7 +73,7 @@ public sealed class PromptsTests(MigratorPostgresFixture fixture) : ModuleTestBa
     [Fact]
     public async Task Prices_ShouldListTheSeededRows_AndKeepHistory()
     {
-        var put = (await PricesAsync(prices => prices.PutAsync(new WoW.Two.Sdk.Beta.Be.Ai.Prices.ModelPriceModel
+        var put = (await PricesAsync(prices => prices.PutAsync(new WoD.Sdk.Beta.Be.Ai.Prices.ModelPriceModel
         {
             Provider = "Anthropic",
             Model = "claude-haiku-5-5",
@@ -88,7 +88,7 @@ public sealed class PromptsTests(MigratorPostgresFixture fixture) : ModuleTestBa
         put.Provider.Should().Be("anthropic");
         all.Should().HaveCount(6, "five seeded rows and the new one");
         all.Where(price => price.Model == "claude-haiku-5-5").Select(price => price.InputPerMTokMicroUsd).Should().Equal(80_000, 100_000);
-        all.Single(price => price.Model == "gpt-6.1-terra").Should().Match<WoW.Two.Sdk.Beta.Be.Ai.Prices.ModelPriceModel>(price =>
+        all.Single(price => price.Model == "gpt-6.1-terra").Should().Match<WoD.Sdk.Beta.Be.Ai.Prices.ModelPriceModel>(price =>
             price.OutputPerMTokMicroUsd == 5_000_000 && price.CacheReadPerMTokMicroUsd == 50_000 && price.Source == "https://developers.openai.com/api/docs/pricing");
     }
 }

@@ -1,12 +1,12 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Module.Persistence;
+using WoD.Sdk.Beta.Be.Ai.Module.Shared;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Prompts;
 
 /// <summary>Integrates the prompt registry in process: use cases, prompt rows in both modes on one table, and the labels
 /// of versioned use cases with their move history.</summary>

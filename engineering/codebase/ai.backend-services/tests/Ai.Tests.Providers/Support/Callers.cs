@@ -1,7 +1,7 @@
 using Microsoft.Extensions.Options;
 using Microsoft.Extensions.Time.Testing;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 namespace Ai.Tests.Providers.Support;
 

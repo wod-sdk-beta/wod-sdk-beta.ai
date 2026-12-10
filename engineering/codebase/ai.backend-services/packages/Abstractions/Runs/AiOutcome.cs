@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Refers to how a run, or one attempt of it, ended.</summary>
 public enum AiOutcome

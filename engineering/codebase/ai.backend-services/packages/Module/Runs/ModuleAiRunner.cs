@@ -1,19 +1,19 @@
 using System.Diagnostics;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Inferences;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Images;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Inferences;
+using WoD.Sdk.Beta.Be.Ai.Module.Images;
+using WoD.Sdk.Beta.Be.Ai.Module.Persistence;
+using WoD.Sdk.Beta.Be.Ai.Module.Prices;
+using WoD.Sdk.Beta.Be.Ai.Module.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Module.Shared;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Runs;
 
 /// <summary>Runs a use case in process: resolves and renders its prompt for every routed model, and the images those prompts
 /// take, before any call; answers from a stored inference of the same data scope when one matches, else calls each model

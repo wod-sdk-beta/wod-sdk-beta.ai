@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module;
+namespace WoD.Sdk.Beta.Be.Ai.Module;
 
 /// <summary>Holds the settings of the in-process Ai module.</summary>
 public sealed class AiModuleOptions

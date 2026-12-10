@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Wire;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Wire;
 
 /// <summary>Represents the body of <see cref="AiRouteConstants.Label"/>: the version a label moves to.</summary>
 public sealed record AiLabelMoveRequest

@@ -2,15 +2,15 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Access;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using IResult = Microsoft.AspNetCore.Http.IResult;
-using WoW.Two.Sdk.Beta.Be.Foundation.Serialization;
-using WoW.Two.Sdk.Beta.Be.Web.ErrorMapping;
-using WoW.Two.Sdk.Beta.Be.Web.ExceptionHandling.Factories;
+using WoD.Sdk.Beta.Be.Foundation.Serialization;
+using WoD.Sdk.Beta.Be.Web.ErrorMapping;
+using WoD.Sdk.Beta.Be.Web.ExceptionHandling.Factories;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Wire;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Wire;
 
 /// <summary>Writes and reads the API's wire: success bodies under <c>data</c> on the be sdk's JSON preset (camelCase,
 /// enums as camelCase words, dictionary keys as written, nulls left out), failures as the be sdk's problem details

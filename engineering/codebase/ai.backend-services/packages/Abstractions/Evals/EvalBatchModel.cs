@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents a queued matrix: the items and scoring rules every cell shares, pinned when it was queued, and its
 /// runs.</summary>

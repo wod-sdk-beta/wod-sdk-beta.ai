@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Represents one call of a use case: its prompt variables, and what to record it against.</summary>
 public sealed record AiRunRequest

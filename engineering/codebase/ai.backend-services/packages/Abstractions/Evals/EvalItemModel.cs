@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents one eval item: the prompt variables and image references frozen when it was added, and the expected
 /// answer.</summary>

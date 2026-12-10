@@ -1,12 +1,12 @@
 {
-  "name": "@wow-two-beta/fe-ai",
+  "name": "@wod-beta/fe-ai",
   "version": "0.0.0",
   "description": "Ai domain UI: the TypeScript mirror of the AI contract, cost and latency formatters, and a read-only eval report view.",
   "type": "module",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wow-two-sdk-beta/wow-two-sdk-beta.ai.git",
+    "url": "git+https://github.com/wod-sdk-beta/wod-sdk-beta.ai.git",
     "directory": "engineering/codebase/ai.frontend-services/packages/fe-ai"
   },
   "files": [

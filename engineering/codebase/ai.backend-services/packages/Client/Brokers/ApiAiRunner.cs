@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Client.Brokers;
+namespace WoD.Sdk.Beta.Be.Ai.Client.Brokers;
 
 /// <summary>Runs a use case on the Ai service (<c>POST runs</c>); the service records the call in the caller's data scope.</summary>
 /// <param name="transport">The API transport.</param>

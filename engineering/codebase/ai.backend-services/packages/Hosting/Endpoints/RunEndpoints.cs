@@ -3,13 +3,13 @@ using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Wire;
-using WoW.Two.Sdk.Beta.Be.Ai.Inferences;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using static WoW.Two.Sdk.Beta.Be.Ai.Hosting.AiApiEndpointRouteBuilderExtensions;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Access;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Wire;
+using WoD.Sdk.Beta.Be.Ai.Inferences;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using static WoD.Sdk.Beta.Be.Ai.Hosting.AiApiEndpointRouteBuilderExtensions;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Endpoints;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Endpoints;
 
 /// <summary>Maps one synchronous run of a use case, in the caller's data scope.</summary>
 internal static class RunEndpoints

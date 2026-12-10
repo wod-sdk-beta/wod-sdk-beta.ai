@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Turns an image reference into its bytes: the host's seam for images a model cannot fetch, such as SCFD's
 /// private file storage (<c>fss:{id}</c>).</summary>

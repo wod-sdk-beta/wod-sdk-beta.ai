@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Client.Brokers;
+namespace WoD.Sdk.Beta.Be.Ai.Client.Brokers;
 
 /// <summary>Keeps use cases, prompts and labels on the Ai service.</summary>
 /// <param name="transport">The API transport.</param>

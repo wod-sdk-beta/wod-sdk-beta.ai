@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Testing.Conformance;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Testing.Conformance;
 
 namespace Ai.Tests.Conformance.Prompts;
 

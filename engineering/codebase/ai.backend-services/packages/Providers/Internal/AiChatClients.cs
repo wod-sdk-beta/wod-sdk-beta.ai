@@ -3,7 +3,7 @@ using Microsoft.Extensions.AI;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Caches one OpenTelemetry-wrapped chat client per provider and model, built by the inner factory.</summary>
 internal sealed class AiChatClients(

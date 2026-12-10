@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
 /// <summary>Validates the keys the module stores: use cases, eval sets and labels.</summary>
 internal static partial class AiKeys

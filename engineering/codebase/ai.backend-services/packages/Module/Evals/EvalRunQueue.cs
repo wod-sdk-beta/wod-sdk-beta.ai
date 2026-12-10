@@ -1,10 +1,10 @@
 using Microsoft.Extensions.DependencyInjection;
 using Npgsql;
 using NpgsqlTypes;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Evals;
 
 /// <summary>Moves eval runs through the queue in single statements over the module's own data source: claim, progress,
 /// heartbeat, finish, cancel and the orphan sweep.</summary>

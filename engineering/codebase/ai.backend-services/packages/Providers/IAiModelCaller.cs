@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Calls a model once, through the provider its reference names; never throws for a provider failure.</summary>
 public interface IAiModelCaller

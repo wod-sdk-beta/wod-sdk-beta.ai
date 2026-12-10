@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Ai.Providers
+# WoD.Sdk.Beta.Be.Ai.Providers
 
 Named model providers on the Microsoft.Extensions.AI `IChatClient` seam, and a one-attempt caller over them.
 
@@ -11,7 +11,7 @@ Named model providers on the Microsoft.Extensions.AI `IChatClient` seam, and a o
   metrics on the source `Experimental.Microsoft.Extensions.AI`).
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Ai.Providers --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Ai.Providers --prerelease
 ```
 
 ## Configuration

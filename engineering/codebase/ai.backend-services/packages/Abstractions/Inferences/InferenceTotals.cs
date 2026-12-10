@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Inferences;
+namespace WoD.Sdk.Beta.Be.Ai.Inferences;
 
 /// <summary>Represents the inference log summed per use case, provider and model over a period.</summary>
 public sealed record InferenceTotals

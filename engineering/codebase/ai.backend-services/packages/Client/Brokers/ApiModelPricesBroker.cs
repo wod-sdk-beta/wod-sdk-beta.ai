@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Client.Brokers;
+namespace WoD.Sdk.Beta.Be.Ai.Client.Brokers;
 
 /// <summary>Keeps model prices on the Ai service.</summary>
 /// <param name="transport">The API transport.</param>

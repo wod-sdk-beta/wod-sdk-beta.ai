@@ -5,9 +5,9 @@ using Ai.Tests.Providers.Support;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Providers.Internal;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
 namespace Ai.Tests.Providers;
 

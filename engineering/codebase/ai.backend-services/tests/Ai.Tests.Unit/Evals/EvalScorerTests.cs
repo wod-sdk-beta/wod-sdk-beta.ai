@@ -1,5 +1,5 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
+using WoD.Sdk.Beta.Be.Ai.Module.Evals;
 
 namespace Ai.Tests.Unit.Evals;
 

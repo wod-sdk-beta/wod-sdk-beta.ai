@@ -1,5 +1,5 @@
 using System.Globalization;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
 namespace Ai.Api.Operator;
 

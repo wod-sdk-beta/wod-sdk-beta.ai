@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
 /// <summary>Reads and writes data scopes: the store keeps <see cref="AiConstants.Unscoped"/> (<c>''</c>) for the unscoped
 /// bucket, a model reads it back as none.</summary>

@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Keeps eval sets and runs them: each run sends every item through one prompt version on one model, scores
 /// the answers, and records them in the inference log, so one report joins accuracy, tokens, cost and ratings.</summary>

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module;
+namespace WoD.Sdk.Beta.Be.Ai.Module;
 
 /// <summary>Holds the names the module registers under, so a Form 1 host's own registrations never collide.</summary>
 public static class AiModuleConstants
@@ -22,5 +22,5 @@ public static class AiModuleConstants
 
     /// <summary>Holds the name of the HTTP client the module fetches public image URIs with; a host configures it with
     /// <c>AddHttpClient(ImageHttpClientName)</c> (a proxy, a handler in tests).</summary>
-    public const string ImageHttpClientName = "wow2-ai-images";
+    public const string ImageHttpClientName = "wod-ai-images";
 }

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Access;
 
 /// <summary>Represents the data scopes one caller may see and write.</summary>
 /// <remarks>A scope is written as the store keeps it: <see cref="AiConstants.Unscoped"/> (<c>""</c>) names the unscoped

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Prompts;
 
 /// <summary>Represents a prompt to save: in place under <see cref="PromptMode.Rewrite"/>, as the next version under
 /// <see cref="PromptMode.Versioned"/>.</summary>

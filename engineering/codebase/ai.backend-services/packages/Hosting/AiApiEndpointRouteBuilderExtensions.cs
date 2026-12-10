@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Endpoints;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Endpoints;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting;
 
 /// <summary>Maps the Ai HTTP API.</summary>
 public static class AiApiEndpointRouteBuilderExtensions

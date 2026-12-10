@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Evals;
 
 /// <summary>Wakes this process's eval worker when a run is queued here, so it need not wait for its next poll; runs
 /// queued by another process wait for that poll.</summary>

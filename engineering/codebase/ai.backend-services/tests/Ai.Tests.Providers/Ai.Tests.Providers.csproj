@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\packages\Providers\WoW.Two.Sdk.Beta.Be.Ai.Providers.csproj" />
+    <ProjectReference Include="..\..\packages\Providers\WoD.Sdk.Beta.Be.Ai.Providers.csproj" />
   </ItemGroup>
 
   <ItemGroup>

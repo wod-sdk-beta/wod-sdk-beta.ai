@@ -3,7 +3,7 @@ using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Runs;
 
 /// <summary>Checks a model's answer against a use case's output schema, at the top level only: the answer is a JSON object
 /// (a surrounding <c>```json</c> fence stripped, or the object found in prose around it), every <c>required</c> property is

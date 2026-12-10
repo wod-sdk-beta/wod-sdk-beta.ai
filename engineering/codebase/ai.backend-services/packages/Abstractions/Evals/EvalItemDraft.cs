@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents an item to add: give <see cref="Input"/>, or a <see cref="Subject"/> a registered
 /// <see cref="IEvalSubjectSource"/> turns into the input once.</summary>

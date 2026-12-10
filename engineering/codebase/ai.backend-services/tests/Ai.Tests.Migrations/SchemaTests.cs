@@ -1,9 +1,9 @@
 using AwesomeAssertions;
 using Dapper;
 using Npgsql;
-using WoW.Two.Sdk.Beta.Be.Ai.Module;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Testing.Data.Migrations;
+using WoD.Sdk.Beta.Be.Ai.Module;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Testing.Data.Migrations;
 
 namespace Ai.Tests.Migrations;
 

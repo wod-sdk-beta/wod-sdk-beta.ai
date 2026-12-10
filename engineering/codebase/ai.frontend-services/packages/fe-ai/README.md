@@ -1,22 +1,22 @@
-# @wow-two-beta/fe-ai
+# @wod-beta/fe-ai
 
 The Ai domain's UI package: the TypeScript mirror of the AI contract, small formatting helpers, and a read-only eval
 report screen. It fetches nothing; a console or product passes it the data.
 
 ```bash
-pnpm add @wow-two-beta/fe-ai @wow-two-beta/fe vue
+pnpm add @wod-beta/fe-ai @wow-two-beta/fe vue
 ```
 
 ```ts
-import { AiConstants, type EvalReportModel } from '@wow-two-beta/fe-ai/contracts';
-import { formatLatency, formatMicroUsd } from '@wow-two-beta/fe-ai/kit';
-import { EvalReportView } from '@wow-two-beta/fe-ai/admin';
+import { AiConstants, type EvalReportModel } from '@wod-beta/fe-ai/contracts';
+import { formatLatency, formatMicroUsd } from '@wod-beta/fe-ai/kit';
+import { EvalReportView } from '@wod-beta/fe-ai/admin';
 ```
 
 The view is styled with Tailwind utilities on the fe sdk theme; add the package to the consumer's Tailwind sources:
 
 ```css
-@source '../../node_modules/@wow-two-beta/fe-ai/dist';
+@source '../../node_modules/@wod-beta/fe-ai/dist';
 ```
 
 | Export | Holds |

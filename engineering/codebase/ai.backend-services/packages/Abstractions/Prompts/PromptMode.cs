@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Prompts;
 
 /// <summary>Refers to how a use case keeps its prompts; both modes share one table.</summary>
 public enum PromptMode

@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Npgsql;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
 /// <summary>Classifies the store's failures.</summary>
 internal static class AiStore

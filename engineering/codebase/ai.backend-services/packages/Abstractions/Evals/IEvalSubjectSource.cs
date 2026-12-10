@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Turns a product's subject into prompt variables, and optionally image references, once, when an eval item is
 /// added from it.</summary>

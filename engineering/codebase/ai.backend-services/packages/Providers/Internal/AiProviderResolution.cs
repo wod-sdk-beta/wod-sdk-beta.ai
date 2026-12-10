@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Resolves a named provider's kind and settings, or says why it cannot be called.</summary>
 internal static class AiProviderResolution

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai;
+namespace WoD.Sdk.Beta.Be.Ai;
 
 /// <summary>Holds the limits and well-known values every form of the AI contract shares.</summary>
 public static class AiConstants

@@ -1,9 +1,9 @@
 using System.Globalization;
 using System.Text.Json;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Client.Brokers;
+namespace WoD.Sdk.Beta.Be.Ai.Client.Brokers;
 
 /// <summary>Keeps eval sets and runs them on the Ai service, within the data scopes it grants the caller: a set, item or run
 /// outside them reads as missing.</summary>

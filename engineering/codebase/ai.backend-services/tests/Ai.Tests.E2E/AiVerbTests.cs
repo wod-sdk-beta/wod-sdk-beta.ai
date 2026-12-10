@@ -5,14 +5,14 @@ using AwesomeAssertions;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Testcontainers.PostgreSql;
-using WoW.Two.Sdk.Beta.Be.Ai.Module;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Ai.Testing.Providers;
-using WoW.Two.Sdk.Beta.Be.Data;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
-using WoW.Two.Sdk.Beta.Be.Meta;
-using WoW.Two.Sdk.Beta.Be.Testing.Containers.Postgres;
+using WoD.Sdk.Beta.Be.Ai.Module;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Testing.Providers;
+using WoD.Sdk.Beta.Be.Data;
+using WoD.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Meta;
+using WoD.Sdk.Beta.Be.Testing.Containers.Postgres;
 
 namespace Ai.Tests.E2E;
 
@@ -157,7 +157,7 @@ public sealed class AiVerbTests : IAsyncLifetime
 
         var file = Path.Combine(folder, "afisha-2.json");
         Data(await RunAsync(caller, "eval", "export", "--set", "afisha-2", "--out", file)).GetProperty("items").GetInt32().Should().Be(1);
-        File.ReadAllText(file).Should().Contain("wow2.ai.eval-set.v1").And.Contain("Tashkent Fashion Week");
+        File.ReadAllText(file).Should().Contain("wod.ai.eval-set.v1").And.Contain("Tashkent Fashion Week");
         await ResetDatabaseAsync();
         await SetUpAsync(mode: "versioned", caller: caller, withSet: false);
         var imported = Data(await RunAsync(caller, "eval", "import", "--file", file));

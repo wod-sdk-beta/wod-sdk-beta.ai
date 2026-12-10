@@ -5,7 +5,7 @@ The code lives in `ai.backend-services/` (.NET) and `ai.frontend-services/` (Vue
 ## Backend
 
 - `Ai.BackendServices.slnx` groups `Packages/`, `Services/` and `Tests/`.
-- `packages/` holds the NuGet family `WoW2.Sdk.Beta.Be.Ai.*`: `Abstractions` (the contract, `AiRouteConstants`,
+- `packages/` holds the NuGet family `WoD.Sdk.Beta.Be.Ai.*`: `Abstractions` (the contract, `AiRouteConstants`,
   `AiScopeConstants`), `Providers` (named model providers, the one-attempt caller, the provider catalog), `Module`
   (Form 1: brokers, runner, `Images/` (`AiImages` limits and type sniffing, `AiImageLoader` over the host's
   `IAiImageResolver`s and the `http(s)` fetch), `Evals/` with the batch pins, `EvalRunQueue` and `AiEvalWorker`, and
@@ -33,9 +33,9 @@ The code lives in `ai.backend-services/` (.NET) and `ai.frontend-services/` (Vue
 
 ## Frontend
 
-A pnpm workspace: `packages/fe-ai` (`@wow-two-beta/fe-ai`, published: `./contracts` — models, routes and scopes —,
+A pnpm workspace: `packages/fe-ai` (`@wod-beta/fe-ai`, published: `./contracts` — models, routes and scopes —,
 `./kit`, `./admin`) and
 `apps/web` (the console that composes `./admin`, private). `scripts/deploy.mjs` copies `apps/web/dist/` to
 `ai.backend-services/service/Ai.Api/wwwroot/`.
 
-Rules: wow-two-ws/conventions/development/repo/structure/domain-structure.md
+Rules: wod-ws/conventions/development/repo/structure/domain-structure.md

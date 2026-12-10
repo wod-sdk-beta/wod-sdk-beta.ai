@@ -1,4 +1,4 @@
-# wow-two-sdk-beta.ai — Product Context
+# wod-sdk-beta.ai — Product Context
 
 *Last updated: 2026-11-17*
 

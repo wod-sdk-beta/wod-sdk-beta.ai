@@ -1,8 +1,8 @@
 using System.Security.Cryptography;
 using System.Text;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
 /// <summary>Computes the hashes the module stores: a prompt row's content hash and an attempt's input hash.</summary>
 internal static class AiHashes

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Prompts;
 
 /// <summary>Represents one prompt row: a use case's text for every model, or for the models its match names.</summary>
 public sealed record PromptModel

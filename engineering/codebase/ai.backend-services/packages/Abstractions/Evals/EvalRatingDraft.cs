@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents a rating of one item's answer in one run, by a person or an agent.</summary>
 public sealed record EvalRatingDraft

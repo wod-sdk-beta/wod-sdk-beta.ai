@@ -2,10 +2,10 @@ using System.Buffers.Binary;
 using System.Globalization;
 using System.Security.Cryptography;
 using System.Text;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Evals;
 
 /// <summary>Picks the items an eval run takes: an explicit subset, then the items carrying every tag, then a sample of
 /// them ranked by a hash of the seed and each item's id.</summary>

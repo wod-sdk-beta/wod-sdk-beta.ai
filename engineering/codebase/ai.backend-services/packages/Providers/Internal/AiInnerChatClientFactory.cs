@@ -7,7 +7,7 @@ using Microsoft.Extensions.AI;
 using OllamaSharp;
 using OpenAI;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Builds a provider's raw chat client for one model; the seam tests replace.</summary>
 internal interface IAiInnerChatClientFactory

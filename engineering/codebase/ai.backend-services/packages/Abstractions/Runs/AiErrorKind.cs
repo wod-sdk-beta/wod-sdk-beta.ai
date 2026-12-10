@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Refers to why one model attempt failed.</summary>
 public enum AiErrorKind

@@ -1,5 +1,5 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Providers;
 
 namespace Ai.Tests.Providers;
 

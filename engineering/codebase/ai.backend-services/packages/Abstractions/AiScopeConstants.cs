@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai;
+namespace WoD.Sdk.Beta.Be.Ai;
 
 /// <summary>Holds the OAuth scopes the Ai HTTP API accepts: what the calling app may ask of it. A token lists every scope
 /// its client may use on the API; each route names the one it needs.</summary>

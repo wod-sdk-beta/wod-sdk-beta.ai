@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Runs a use case: resolves its prompt for each routed model, calls the model, checks the answer against the
 /// output schema, falls back along the route, and records every attempt with its tokens and cost.</summary>

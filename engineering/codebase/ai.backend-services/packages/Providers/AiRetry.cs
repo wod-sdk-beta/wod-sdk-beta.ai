@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Tells which failed attempts are worth another try.</summary>
 public static class AiRetry

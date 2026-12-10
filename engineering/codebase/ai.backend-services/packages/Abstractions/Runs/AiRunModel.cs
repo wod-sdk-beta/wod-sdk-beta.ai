@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Inferences;
+using WoD.Sdk.Beta.Be.Ai.Inferences;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Represents a run's result: the answer when one passed the schema, and every attempt it took.</summary>
 public sealed record AiRunModel

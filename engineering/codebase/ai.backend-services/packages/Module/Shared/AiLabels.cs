@@ -1,8 +1,8 @@
 using System.Text.Json;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
 /// <summary>Writes and reads the contract's enumerations as the store's text labels: snake_case member names
 /// (<c>schema_invalid</c>, <c>not_configured</c>), as the migrations' check constraints list them.</summary>

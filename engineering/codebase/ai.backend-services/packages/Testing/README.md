@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Ai.Testing
+# WoD.Sdk.Beta.Be.Ai.Testing
 
 The Ai test kit:
 
@@ -12,7 +12,7 @@ The Ai test kit:
   test spends money; the form under test runs no eval worker.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Ai.Testing --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Ai.Testing --prerelease
 ```
 
 ```csharp

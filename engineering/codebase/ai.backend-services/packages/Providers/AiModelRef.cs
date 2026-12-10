@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Represents a model reference, <c>{provider}/{model}</c>, such as <c>anthropic/claude-haiku-5-5</c>.</summary>
 /// <param name="Provider">The configured provider name.</param>

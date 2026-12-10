@@ -1,10 +1,10 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using Xunit;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Testing.Conformance;
+namespace WoD.Sdk.Beta.Be.Ai.Testing.Conformance;
 
 /// <summary>The conformance suite of <see cref="IPromptsBroker"/>: rewrite and versioned saves on one table, labels, and
 /// the resolution rules every implementation keeps.</summary>

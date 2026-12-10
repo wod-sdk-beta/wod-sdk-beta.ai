@@ -5,9 +5,9 @@ using System.Text;
 using System.Text.Json;
 using Anthropic.Exceptions;
 using OllamaSharp.Models.Exceptions;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Maps a provider failure onto an <see cref="AiErrorKind"/> and a short, key-free message.</summary>
 internal static class AiErrorClassifier

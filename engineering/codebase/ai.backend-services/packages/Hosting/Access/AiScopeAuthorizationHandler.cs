@@ -1,7 +1,7 @@
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authorization;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Access;
 
 /// <summary>Grants an <see cref="AiScopeRequirement"/> when the authenticated principal lists its scope in a scope claim:
 /// <c>scope</c> (OAuth 2.0, space-separated), <c>scp</c> (Entra) or the mapped Microsoft claim type, as one value or

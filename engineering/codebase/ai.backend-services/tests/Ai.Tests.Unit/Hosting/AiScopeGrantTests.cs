@@ -4,9 +4,9 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.FileProviders;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
+using WoD.Sdk.Beta.Be.Ai;
+using WoD.Sdk.Beta.Be.Ai.Hosting;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Access;
 
 namespace Ai.Tests.Unit.Hosting;
 

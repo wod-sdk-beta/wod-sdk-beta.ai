@@ -12,12 +12,12 @@
 
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be" />
+    <PackageReference Include="WoD.Sdk.Beta.Be" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Abstractions\WoW.Two.Sdk.Beta.Be.Ai.Abstractions.csproj" />
-    <ProjectReference Include="..\Providers\WoW.Two.Sdk.Beta.Be.Ai.Providers.csproj" />
+    <ProjectReference Include="..\Abstractions\WoD.Sdk.Beta.Be.Ai.Abstractions.csproj" />
+    <ProjectReference Include="..\Providers\WoD.Sdk.Beta.Be.Ai.Providers.csproj" />
   </ItemGroup>
 
   <ItemGroup>

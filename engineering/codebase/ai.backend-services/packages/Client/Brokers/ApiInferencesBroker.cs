@@ -1,8 +1,8 @@
 using System.Globalization;
-using WoW.Two.Sdk.Beta.Be.Ai.Inferences;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Inferences;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Client.Brokers;
+namespace WoD.Sdk.Beta.Be.Ai.Client.Brokers;
 
 /// <summary>Reads the inference log on the Ai service, within the data scopes it grants the caller.</summary>
 /// <remarks>A filter naming no scope reads every scope the service grants; one naming an empty list reads nothing, with no

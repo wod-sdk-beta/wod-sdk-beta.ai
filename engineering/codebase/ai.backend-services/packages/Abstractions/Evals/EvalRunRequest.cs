@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents one cell of an eval matrix: a set run through one prompt version on one model.</summary>
 /// <remarks>The sample fields pick the items (<see cref="EvalSampleModel"/>): <see cref="ItemIds"/>, then

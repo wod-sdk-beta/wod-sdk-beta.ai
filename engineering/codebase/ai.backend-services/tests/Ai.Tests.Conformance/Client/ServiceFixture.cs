@@ -1,9 +1,9 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Testcontainers.PostgreSql;
-using WoW.Two.Sdk.Beta.Be.Ai.Client;
-using WoW.Two.Sdk.Beta.Be.Testing;
-using WoW.Two.Sdk.Beta.Be.Testing.Containers.Postgres;
+using WoD.Sdk.Beta.Be.Ai.Client;
+using WoD.Sdk.Beta.Be.Testing;
+using WoD.Sdk.Beta.Be.Testing.Containers.Postgres;
 
 namespace Ai.Tests.Conformance.Client;
 

@@ -1,4 +1,4 @@
-# wow-two-sdk-beta.ai — Iteration Guide
+# wod-sdk-beta.ai — Iteration Guide
 
 *Last updated: 2026-11-13*
 

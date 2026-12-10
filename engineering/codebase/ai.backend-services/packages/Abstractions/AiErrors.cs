@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai;
+namespace WoD.Sdk.Beta.Be.Ai;
 
 /// <summary>Holds the error catalogue of the AI contract.</summary>
 /// <remarks>A model call that fails is not an error: <see cref="Runs.IAiRunner.RunAsync"/> answers it as an outcome with

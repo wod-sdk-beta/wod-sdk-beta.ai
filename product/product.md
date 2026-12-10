@@ -1,21 +1,21 @@
-# wow-two-sdk-beta.ai — Capability spec
+# wod-sdk-beta.ai — Capability spec
 
 *Last updated: 2026-11-13*
 
 > The capability's definition: what it does, for whom, in which forms. State and decisions: `context.md`; one spec per
-> feature group in `features/`. Rules: wow-two-ws/conventions/development/capability-forms.md.
+> feature group in `features/`. Rules: wod-ws/conventions/development/capability-forms.md.
 
 ## Problem
 
 - Several products call language models: SCFD classifies harvested posts, Haven classifies listings, sift scores videos, and Ocharo's events need kinds and fields.
 - Each call needs the same machinery: provider keys, a fallback provider, prompts that change without a deploy, a record of every call's tokens and cost, and a way to compare prompts and models before switching.
-- The layer owns state (prompts with their versions, the inference log, prices, eval sets and results) and secrets (provider keys), so it is a domain, not a core helper (wow-two-ws `ideas/ai-layer-analysis.md`, OQ-1).
+- The layer owns state (prompts with their versions, the inference log, prices, eval sets and results) and secrets (provider keys), so it is a domain, not a core helper (wod-ws `ideas/ai-layer-analysis.md`, OQ-1).
 
 ## Forms
 
 | Form | Ships | Named consumer | State |
 |---|---|---|---|
-| 1 · library | `WoW2.Sdk.Beta.Be.Ai.Module` + `…Ai.Providers` | SCFD (`wow-two-sdk-beta.harvest`), Haven | v0.1 |
+| 1 · library | `WoD.Sdk.Beta.Be.Ai.Module` + `…Ai.Providers` | SCFD (`wod-sdk-beta.harvest`), Haven | v0.1 |
 | 2 · self-hosted service | `…Ai.Client` + the `ai` image | the local eval bench | the image runs the verbs; HTTP brokers later |
 | 3 · provided service | `…Ai.Client` | — | backlog |
 
@@ -47,6 +47,6 @@
 
 ## Sources
 
-- wow-two-ws `ideas/ai-layer-analysis.md` — the analysis and target design
-- wow-two-ws `ideas/ai-classification-providers.md` — the provider pick, prices and the eval plan
-- wow-two-ws `system/sessions/events-integration/events-integration.md` #54, #55, #64
+- wod-ws `ideas/ai-layer-analysis.md` — the analysis and target design
+- wod-ws `ideas/ai-classification-providers.md` — the provider pick, prices and the eval plan
+- wod-ws `system/sessions/events-integration/events-integration.md` #54, #55, #64

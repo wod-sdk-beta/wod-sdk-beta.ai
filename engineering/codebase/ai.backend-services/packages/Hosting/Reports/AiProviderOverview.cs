@@ -1,9 +1,9 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Reports;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Reports;
 
 /// <summary>Represents one provider as <c>GET providers</c> and <c>ai providers</c> show it: the catalog's entry, the models
 /// it has a price for, and, on request, the models it serves now. Never its key.</summary>

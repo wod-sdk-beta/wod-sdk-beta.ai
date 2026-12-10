@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Http;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Access;
 
 /// <summary>Decides which data scopes a caller of the Ai HTTP API sees and writes: the host's tenant rule.</summary>
 /// <remarks>

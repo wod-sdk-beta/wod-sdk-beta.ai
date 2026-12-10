@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting;
 
 /// <summary>Holds the settings of the Ai HTTP API (<c>AddAiApi</c>).</summary>
 public sealed class AiApiOptions

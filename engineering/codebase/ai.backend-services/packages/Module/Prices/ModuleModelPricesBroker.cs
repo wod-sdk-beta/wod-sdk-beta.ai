@@ -1,10 +1,10 @@
 using Microsoft.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Module.Persistence;
+using WoD.Sdk.Beta.Be.Ai.Module.Shared;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Prices;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Prices;
 
 /// <summary>Integrates model prices in process: rows with history, one per provider, model and start.</summary>
 /// <param name="db">The module's store.</param>

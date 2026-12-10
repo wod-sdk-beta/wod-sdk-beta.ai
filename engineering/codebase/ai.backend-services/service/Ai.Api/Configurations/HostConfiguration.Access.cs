@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Authentication.JwtBearer;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting;
-using WoW.Two.Sdk.Beta.Be.Ai.Module;
+using WoD.Sdk.Beta.Be.Ai.Hosting;
+using WoD.Sdk.Beta.Be.Ai.Module;
 
 namespace Ai.Api.Configurations;
 

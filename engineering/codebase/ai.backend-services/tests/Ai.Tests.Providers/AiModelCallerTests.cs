@@ -4,9 +4,9 @@ using AwesomeAssertions;
 using Microsoft.Extensions.AI;
 using Microsoft.Extensions.Time.Testing;
 using Ai.Tests.Providers.Support;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Providers.Internal;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
 namespace Ai.Tests.Providers;
 
@@ -81,7 +81,7 @@ public sealed class AiModelCallerTests
     [Fact]
     public void TryBuild_ShouldRefuseImages_ForAKindThatTakesNone()
     {
-        var built = WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal.AiModelCaller.TryBuild(Request() with { Images = [new AiImageContent(new byte[] { 1 }, "image/png")] }, "other", out _, out _, out var problem);
+        var built = WoD.Sdk.Beta.Be.Ai.Providers.Internal.AiModelCaller.TryBuild(Request() with { Images = [new AiImageContent(new byte[] { 1 }, "image/png")] }, "other", out _, out _, out var problem);
 
         built.Should().BeFalse();
         problem.Should().Be("The provider kind 'other' takes no images.");
@@ -179,7 +179,7 @@ public sealed class AiModelCallerTests
 
     [Theory]
     [InlineData("{not json", null, "does not parse")]
-    [InlineData(null, "extreme", "not none, low, medium or high")]
+    [InlineData(null, "extreme", "does not support the effort 'extreme'")]
     public async Task CallAsync_ShouldAnswerBadRequest_WithoutACall_WhenTheRequestIsInvalid(string? schema, string? effort, string error)
     {
         var client = new FakeChatClient();

@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Names the provider kinds <see cref="AiProviderOptions.Kind"/> takes.</summary>
 public static class AiProviderKinds

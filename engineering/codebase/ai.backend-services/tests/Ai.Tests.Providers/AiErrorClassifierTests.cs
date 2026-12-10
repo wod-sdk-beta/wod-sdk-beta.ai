@@ -5,8 +5,8 @@ using System.Text.Json;
 using Anthropic.Exceptions;
 using AwesomeAssertions;
 using OllamaSharp.Models.Exceptions;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Providers.Internal;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
 namespace Ai.Tests.Providers;
 

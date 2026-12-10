@@ -1,6 +1,6 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Module.Prices;
+using WoD.Sdk.Beta.Be.Ai.Prices;
 
 namespace Ai.Tests.Unit.Prices;
 

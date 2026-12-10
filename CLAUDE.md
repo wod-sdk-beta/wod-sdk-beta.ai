@@ -1,6 +1,6 @@
-# wow-two-sdk-beta.ai
+# wod-sdk-beta.ai
 
-WoW2 AI: routes model calls across providers with fallback, keeps prompts and their versions in tables, logs every inference with its tokens and cost, and runs evals that compare prompts and models on one report.
+WoD AI: routes model calls across providers with fallback, keeps prompts and their versions in tables, logs every inference with its tokens and cost, and runs evals that compare prompts and models on one report.
 
 ## Lazy loading
 
@@ -14,7 +14,7 @@ WoW2 AI: routes model calls across providers with fallback, keeps prompts and th
 product/                 ← the capability (no code): product · context · features · flows · brand
 engineering/             ← the HOW
 ├── architecture/        ← architecture · contract · package-registry · decisions/ · flows/
-├── development/         ← this repo's dev guidelines (defer to wow-two-ws/conventions/)
+├── development/         ← this repo's dev guidelines (defer to wod-ws/conventions/)
 ├── planning/            ← backlog.md + version-track/v{X.Y}/ (newest = active; drives the image version only)
 ├── deployment/          ← deploy.yml · Dockerfile · docker-compose.yml · deployment.md
 ├── research/ · scripts/ ← analyses · release helpers publish-packages.yml calls
@@ -25,7 +25,7 @@ engineering/             ← the HOW
 
 ## Rules
 
-- Shape: wow-two-ws/conventions/development/repo/structure/domain-structure.md; repo-specific deltas only in `engineering/development/`.
+- Shape: wod-ws/conventions/development/repo/structure/domain-structure.md; repo-specific deltas only in `engineering/development/`.
 - The contract lives in `packages/Abstractions`; Module (Form 1) implements it over `packages/Providers`, Hosting maps
   it to the HTTP API under `api/ai/`, and the Client's HTTP brokers call that API (Forms 2/3). `Ai.Tests.Conformance`
   runs `PromptsBrokerConformance` and `EvalsBrokerConformance` (`packages/Testing`) against the module and the client.

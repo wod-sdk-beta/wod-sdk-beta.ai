@@ -8,18 +8,18 @@
     (dotnet user-secrets set "Ai:Providers:anthropic:ApiKey" …), the target's settings when deployed.
   -->
   <PropertyGroup>
-    <UserSecretsId>wow2-ai-api-7f1c2d4e-5b8a-4c61-9e3f-a0d2b6c1e4f7</UserSecretsId>
+    <UserSecretsId>wod-ai-api-7f1c2d4e-5b8a-4c61-9e3f-a0d2b6c1e4f7</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="WoW2.Sdk.Beta.Be" />
+    <PackageReference Include="WoD.Sdk.Beta.Be" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\packages\Hosting\WoW.Two.Sdk.Beta.Be.Ai.Hosting.csproj" />
-    <ProjectReference Include="..\..\packages\Module\WoW.Two.Sdk.Beta.Be.Ai.Module.csproj" />
-    <ProjectReference Include="..\..\packages\Providers\WoW.Two.Sdk.Beta.Be.Ai.Providers.csproj" />
+    <ProjectReference Include="..\..\packages\Hosting\WoD.Sdk.Beta.Be.Ai.Hosting.csproj" />
+    <ProjectReference Include="..\..\packages\Module\WoD.Sdk.Beta.Be.Ai.Module.csproj" />
+    <ProjectReference Include="..\..\packages\Providers\WoD.Sdk.Beta.Be.Ai.Providers.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

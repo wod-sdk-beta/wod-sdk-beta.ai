@@ -1,6 +1,6 @@
 using Microsoft.Extensions.AI;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 namespace Ai.Tests.Providers.Support;
 

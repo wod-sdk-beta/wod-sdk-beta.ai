@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents which of a set's items a run takes: an explicit subset, the items carrying every tag, and a
 /// deterministic sample of them.</summary>

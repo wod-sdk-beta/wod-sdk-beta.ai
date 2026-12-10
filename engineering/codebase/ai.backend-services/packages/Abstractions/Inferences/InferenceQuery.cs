@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Inferences;
+namespace WoD.Sdk.Beta.Be.Ai.Inferences;
 
 /// <summary>Represents a filter over the inference log, newest first.</summary>
 public sealed record InferenceQuery

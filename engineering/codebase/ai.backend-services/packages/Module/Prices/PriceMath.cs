@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Prices;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Prices;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Prices;
 
 /// <summary>Prices one attempt from the price row in effect when it started.</summary>
 /// <remarks>Input tokens include the cached ones: the uncached rest bills at the input price, cache reads and writes at

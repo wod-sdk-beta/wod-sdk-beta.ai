@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai;
+namespace WoD.Sdk.Beta.Be.Ai;
 
 /// <summary>Holds the Ai HTTP API's routes, relative to the host's root, so the Hosting package maps them and the Client
 /// package calls them from one list.</summary>

@@ -1,6 +1,6 @@
 # deployment/
 
-How wow-two-sdk-beta.ai's service ships. Descriptor format: wow-two-ws/conventions/deployment/descriptor/deploy-descriptor.md.
+How wod-sdk-beta.ai's service ships. Descriptor format: wod-ws/conventions/deployment/descriptor/deploy-descriptor.md.
 The packages ship separately, from `publish-packages.yml` (`engineering/scripts/scripts.md`).
 
 | File | Role |
@@ -12,7 +12,7 @@ The packages ship separately, from `publish-packages.yml` (`engineering/scripts/
 ## Contract with Wheelhouse
 
 - Image: `ghcr.io/<owner>/<repo>/ai`, published by `.github/workflows/publish-docker-image.yml` through the shared
-  `delivery.yml` of `wow-two-platform.pipelines` (pinned `v0.12.0`); CI never deploys. `v0.10.0` and later carry the
+  `delivery.yml` of `wod-platform.pipelines` (pinned `v0.12.0`); CI never deploys. `v0.10.0` and later carry the
   typed setting keys (`settings.keys`) into the bundle, and `v0.12.0` the `migrate:` step and the sets each item's
   image hosts; the runner needs Wheelhouse v0.5 or later.
 - Version: `X.Y` from the newest `planning/version-track/v{X.Y}/`; the image tag and `GET /api/system/status` report the

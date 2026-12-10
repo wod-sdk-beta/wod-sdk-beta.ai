@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Prompts;
 
 /// <summary>Represents a label's position: which version of a versioned use case it points at.</summary>
 public sealed record PromptLabelModel

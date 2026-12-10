@@ -3,8 +3,8 @@ using System.Text.Json.Nodes;
 using AwesomeAssertions;
 using Ai.Tests.Providers.Support;
 using Microsoft.Extensions.Time.Testing;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
 namespace Ai.Tests.Providers;
 
@@ -398,12 +398,12 @@ public sealed class AiProviderWireTests
     {
         var handler = new StubHandler(HttpStatusCode.OK, kind == "openai" ? OpenAiAnswer : OllamaAnswer.ReplaceLineEndings(" "));
         var providers = Callers.Providers();
-        using var factory = new WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal.AiInnerChatClientFactory(() => handler);
+        using var factory = new WoD.Sdk.Beta.Be.Ai.Providers.Internal.AiInnerChatClientFactory(() => handler);
         var client = factory.Create(provider, kind, providers.Providers[provider], model);
         var request = Request(provider, model) with { JsonSchema = Schema };
-        WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal.AiModelCaller.TryBuild(request, kind, out var messages, out var options, out _).Should().BeTrue();
+        WoD.Sdk.Beta.Be.Ai.Providers.Internal.AiModelCaller.TryBuild(request, kind, out var messages, out var options, out _).Should().BeTrue();
 
-        WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal.AiModelCaller.UseSchemaInInstructions(messages, options, request, kind);
+        WoD.Sdk.Beta.Be.Ai.Providers.Internal.AiModelCaller.UseSchemaInInstructions(messages, options, request, kind);
         await client.GetResponseAsync(messages, options);
 
         var body = JsonNode.Parse(handler.LastBody!)!;

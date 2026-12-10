@@ -2,15 +2,15 @@ using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Reports;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Wire;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Access;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Reports;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Wire;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using IResult = Microsoft.AspNetCore.Http.IResult;
-using static WoW.Two.Sdk.Beta.Be.Ai.Hosting.AiApiEndpointRouteBuilderExtensions;
+using static WoD.Sdk.Beta.Be.Ai.Hosting.AiApiEndpointRouteBuilderExtensions;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Endpoints;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Endpoints;
 
 /// <summary>Maps evals: sets, items, runs now or queued, status, cancel, ratings, reports, export and import, each inside
 /// the caller's data scopes. A set, item or run outside them answers as missing.</summary>

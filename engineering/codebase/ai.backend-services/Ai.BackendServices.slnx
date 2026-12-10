@@ -1,11 +1,11 @@
 <Solution>
   <Folder Name="/Packages/">
-    <Project Path="packages/Abstractions/WoW.Two.Sdk.Beta.Be.Ai.Abstractions.csproj" />
-    <Project Path="packages/Client/WoW.Two.Sdk.Beta.Be.Ai.Client.csproj" />
-    <Project Path="packages/Hosting/WoW.Two.Sdk.Beta.Be.Ai.Hosting.csproj" />
-    <Project Path="packages/Module/WoW.Two.Sdk.Beta.Be.Ai.Module.csproj" />
-    <Project Path="packages/Providers/WoW.Two.Sdk.Beta.Be.Ai.Providers.csproj" />
-    <Project Path="packages/Testing/WoW.Two.Sdk.Beta.Be.Ai.Testing.csproj" />
+    <Project Path="packages/Abstractions/WoD.Sdk.Beta.Be.Ai.Abstractions.csproj" />
+    <Project Path="packages/Client/WoD.Sdk.Beta.Be.Ai.Client.csproj" />
+    <Project Path="packages/Hosting/WoD.Sdk.Beta.Be.Ai.Hosting.csproj" />
+    <Project Path="packages/Module/WoD.Sdk.Beta.Be.Ai.Module.csproj" />
+    <Project Path="packages/Providers/WoD.Sdk.Beta.Be.Ai.Providers.csproj" />
+    <Project Path="packages/Testing/WoD.Sdk.Beta.Be.Ai.Testing.csproj" />
   </Folder>
   <Folder Name="/Services/">
     <Project Path="service/Ai.Api/Ai.Api.csproj" />

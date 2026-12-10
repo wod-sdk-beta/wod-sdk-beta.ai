@@ -1,11 +1,11 @@
-# WoW2.Sdk.Beta.Be.Ai.Hosting
+# WoD.Sdk.Beta.Be.Ai.Hosting
 
 The Ai HTTP API any ASP.NET Core host mounts over the contract's brokers — the module in process (`AddAi()` beside
 `AddAiProviders(configuration)`), or any other implementation. `AddAiApi()` registers one authorization policy per
 `ai.*` scope and the data-scope seam; `MapAiApi()` maps the routes under `api/ai/`.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Ai.Hosting --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Ai.Hosting --prerelease
 ```
 
 ```csharp

@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Prompts;
 
 /// <summary>Renders a prompt template's <c>{{name}}</c> placeholders from a call's variables.</summary>
 /// <remarks>A name is letters, digits, <c>_</c>, <c>.</c> and <c>-</c>, matched exactly; spaces inside the braces are

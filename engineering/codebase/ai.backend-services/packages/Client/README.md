@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Ai.Client
+# WoD.Sdk.Beta.Be.Ai.Client
 
 Forms 2 and 3 of the Ai capability: `IAiRunner`, `IPromptsBroker`, `IModelPricesBroker`, `IInferencesBroker` and
 `IEvalsBroker` over the running Ai service's HTTP API (the Hosting package's routes under `api/ai/`), sharing one named
@@ -6,7 +6,7 @@ Forms 2 and 3 of the Ai capability: `IAiRunner`, `IPromptsBroker`, `IModelPrices
 `AddAiProviders` — and keeps the code that calls the brokers.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Ai.Client --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Ai.Client --prerelease
 ```
 
 ```csharp

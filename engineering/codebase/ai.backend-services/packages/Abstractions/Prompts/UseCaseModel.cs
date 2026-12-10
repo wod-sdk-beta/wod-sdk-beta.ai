@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Prompts;
 
 /// <summary>Represents one AI use case: how it keeps prompts, what its answer looks like, and which models it tries.</summary>
 public sealed record UseCaseModel

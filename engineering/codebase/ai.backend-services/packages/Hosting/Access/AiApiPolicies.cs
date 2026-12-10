@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Access;
 
 /// <summary>Holds the authorization policies <c>AddAiApi</c> registers, one per <see cref="AiScopeConstants"/> scope,
 /// named apart from a host's own policies.</summary>

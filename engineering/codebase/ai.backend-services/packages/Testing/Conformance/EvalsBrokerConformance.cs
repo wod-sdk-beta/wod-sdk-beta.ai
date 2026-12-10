@@ -1,12 +1,12 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 using Xunit;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Testing.Conformance;
+namespace WoD.Sdk.Beta.Be.Ai.Testing.Conformance;
 
 /// <summary>The conformance suite of <see cref="IEvalsBroker"/>: sets and items, a run now, a queued batch with its pins,
 /// cancel, ratings, the report and export/import, as every implementation keeps them.</summary>

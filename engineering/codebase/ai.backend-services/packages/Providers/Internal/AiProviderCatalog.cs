@@ -1,8 +1,8 @@
 using Anthropic.Core;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Describes the configured providers and asks them for their live model ids, never throwing for a provider
 /// failure and never revealing a key.</summary>

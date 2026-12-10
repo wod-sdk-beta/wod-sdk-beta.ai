@@ -1,5 +1,5 @@
 using Ai.Api.Operator;
-using WoW.Two.Sdk.Beta.Be.Meta;
+using WoD.Sdk.Beta.Be.Meta;
 
 namespace Ai.Api.Configurations;
 

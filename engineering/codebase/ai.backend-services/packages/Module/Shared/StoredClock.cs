@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Shared;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Shared;
 
 /// <summary>Reads the clock at the precision the store keeps, so what a write returns equals what a later read returns.</summary>
 /// <remarks>PostgreSQL's <c>timestamptz</c> keeps microseconds; an untruncated instant would come back one tick different.</remarks>

@@ -3,24 +3,24 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Options;
 using Npgsql;
-using WoW.Two.Sdk.Beta.Be.Ai.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Inferences;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Evals;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Images;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Inferences;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Runs;
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Data.Abstractions;
-using WoW.Two.Sdk.Beta.Be.Data.EntityFrameworkCore;
-using WoW.Two.Sdk.Beta.Be.Data.Migrations.Bespoke;
-using WoW.Two.Sdk.Beta.Be.Observability.HealthChecks;
+using WoD.Sdk.Beta.Be.Ai.Evals;
+using WoD.Sdk.Beta.Be.Ai.Inferences;
+using WoD.Sdk.Beta.Be.Ai.Module.Evals;
+using WoD.Sdk.Beta.Be.Ai.Module.Images;
+using WoD.Sdk.Beta.Be.Ai.Module.Inferences;
+using WoD.Sdk.Beta.Be.Ai.Module.Persistence;
+using WoD.Sdk.Beta.Be.Ai.Module.Prices;
+using WoD.Sdk.Beta.Be.Ai.Module.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Module.Runs;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Data.Abstractions;
+using WoD.Sdk.Beta.Be.Data.EntityFrameworkCore;
+using WoD.Sdk.Beta.Be.Data.Migrations.Bespoke;
+using WoD.Sdk.Beta.Be.Observability.HealthChecks;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module;
+namespace WoD.Sdk.Beta.Be.Ai.Module;
 
 /// <summary>Registers the in-process Ai module (Form 1).</summary>
 public static class AiModuleServiceCollectionExtensions
@@ -77,7 +77,7 @@ public static class AiModuleServiceCollectionExtensions
         services.AddScoped<IPromptsBroker, ModulePromptsBroker>();
         services.AddScoped<IModelPricesBroker, ModuleModelPricesBroker>();
         services.AddScoped<IInferencesBroker, ModuleInferencesBroker>();
-        services.AddHttpClient(AiModuleConstants.ImageHttpClientName, client => client.DefaultRequestHeaders.UserAgent.ParseAdd("wow2-ai-images/1.0"));
+        services.AddHttpClient(AiModuleConstants.ImageHttpClientName, client => client.DefaultRequestHeaders.UserAgent.ParseAdd("wod-ai-images/1.0"));
         services.AddScoped<AiImageLoader>();
         services.AddScoped<ModuleAiRunner>();
         services.AddScoped<IAiRunner>(provider => provider.GetRequiredService<ModuleAiRunner>());

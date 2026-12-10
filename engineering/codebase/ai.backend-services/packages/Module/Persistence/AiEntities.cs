@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Persistence;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Persistence;
 
 /// <summary>Maps a row of <c>ai_use_cases</c>.</summary>
 internal sealed class UseCaseEntity

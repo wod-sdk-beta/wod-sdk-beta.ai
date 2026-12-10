@@ -1,6 +1,6 @@
 using Microsoft.Extensions.AI;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers.Internal;
+namespace WoD.Sdk.Beta.Be.Ai.Providers.Internal;
 
 /// <summary>Reads a response's <see cref="UsageDetails"/> into the result's token counts.</summary>
 /// <remarks>

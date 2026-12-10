@@ -1,4 +1,4 @@
-# WoW2.Sdk.Beta.Be.Ai.Module
+# WoD.Sdk.Beta.Be.Ai.Module
 
 Form 1 of the Ai capability, in the consumer's process over the consumer's PostgreSQL database:
 
@@ -29,7 +29,7 @@ sdk's `MigrateCommand`) apply it with every other set, and a local run's boot do
 Providers package; the host composes `AddAiProviders(configuration)` beside `AddAi()`.
 
 ```bash
-dotnet add package WoW2.Sdk.Beta.Be.Ai.Module --prerelease
+dotnet add package WoD.Sdk.Beta.Be.Ai.Module --prerelease
 ```
 
 ```csharp

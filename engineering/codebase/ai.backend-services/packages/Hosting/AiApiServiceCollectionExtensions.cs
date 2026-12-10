@@ -3,9 +3,9 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Access;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting;
 
 /// <summary>Registers the Ai HTTP API's services.</summary>
 public static class AiApiServiceCollectionExtensions

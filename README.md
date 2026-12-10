@@ -1,19 +1,19 @@
-# wow-two-sdk-beta.ai
+# wod-sdk-beta.ai
 
-WoW2 AI: routes model calls across providers with fallback, keeps prompts and their versions in tables, logs every inference with its tokens and cost, and runs evals that compare prompts and models on one report.
+WoD AI: routes model calls across providers with fallback, keeps prompts and their versions in tables, logs every inference with its tokens and cost, and runs evals that compare prompts and models on one report.
 
 ## Artifacts
 
 | Artifact | Registry | Line · tag | Install |
 |---|---|---|---|
-| `WoW2.Sdk.Beta.Be.Ai.Abstractions` — the contract | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Ai.Abstractions --prerelease` |
-| `WoW2.Sdk.Beta.Be.Ai.Providers` — named model providers and the one-attempt caller | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Ai.Providers --prerelease` |
-| `WoW2.Sdk.Beta.Be.Ai.Module` — Form 1, in process | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Ai.Module --prerelease` |
-| `WoW2.Sdk.Beta.Be.Ai.Hosting` — the HTTP API any host mounts (`AddAiApi`, `MapAiApi`) | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Ai.Hosting --prerelease` |
-| `WoW2.Sdk.Beta.Be.Ai.Client` — Forms 2 and 3, the five brokers over HTTP | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Ai.Client --prerelease` |
-| `WoW2.Sdk.Beta.Be.Ai.Testing` — scripted model caller and the prompts and evals conformance suites | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoW2.Sdk.Beta.Be.Ai.Testing --prerelease` |
-| `@wow-two-beta/fe-ai` — contract mirror, formatters, eval report view | npm | `0.0.z` · `fe-v*` | `pnpm add @wow-two-beta/fe-ai` |
-| `ai` service image | GHCR | `X.Y.Z` · `v*` | `ghcr.io/wow-two-sdk-beta/wow-two-sdk-beta.ai/ai`, deployed by Wheelhouse |
+| `WoD.Sdk.Beta.Be.Ai.Abstractions` — the contract | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Abstractions --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Providers` — named model providers and the one-attempt caller | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Providers --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Module` — Form 1, in process | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Module --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Hosting` — the HTTP API any host mounts (`AddAiApi`, `MapAiApi`) | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Hosting --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Client` — Forms 2 and 3, the five brokers over HTTP | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Client --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Testing` — scripted model caller and the prompts and evals conformance suites | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Testing --prerelease` |
+| `@wod-beta/fe-ai` — contract mirror, formatters, eval report view | npm | `0.0.z` · `fe-v*` | `pnpm add @wod-beta/fe-ai` |
+| `ai` service image | GHCR | `X.Y.Z` · `v*` | `ghcr.io/wod-sdk-beta/wod-sdk-beta.ai/ai`, deployed by Wheelhouse |
 
 A product pins the family with one `AiSdkVersion` property beside `BackendSdkVersion`.
 
@@ -94,4 +94,4 @@ bash engineering/scripts/test-next-version.sh
 - Contract: `engineering/architecture/contract.md` · packages: `engineering/architecture/package-registry.md`
 - Releases: `engineering/scripts/scripts.md` · deployment: `engineering/deployment/deployment.md`
 - Plan: `engineering/planning/backlog.md` · active version: newest `engineering/planning/version-track/v{X.Y}/`
-- Conventions: `wow-two-ws/conventions/development/repo/structure/domain-structure.md`
+- Conventions: `wod-ws/conventions/development/repo/structure/domain-structure.md`

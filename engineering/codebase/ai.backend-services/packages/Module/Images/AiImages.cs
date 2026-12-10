@@ -1,7 +1,7 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Errors;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Errors;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Images;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Images;
 
 /// <summary>Checks image references against the module's limits, and reads an image's media type from its bytes.</summary>
 internal static class AiImages

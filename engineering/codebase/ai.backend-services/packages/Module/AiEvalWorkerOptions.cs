@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module;
+namespace WoD.Sdk.Beta.Be.Ai.Module;
 
 /// <summary>Holds the settings of the eval worker (<c>AddAiEvalWorker</c>).</summary>
 public sealed class AiEvalWorkerOptions

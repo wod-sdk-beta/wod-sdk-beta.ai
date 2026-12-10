@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents an eval matrix to queue: every model × every prompt version or label, one run per cell, all
 /// sharing a batch id and one sample.</summary>

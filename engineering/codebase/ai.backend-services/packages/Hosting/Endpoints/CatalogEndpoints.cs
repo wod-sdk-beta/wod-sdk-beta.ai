@@ -3,15 +3,15 @@ using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Access;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Reports;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting.Wire;
-using WoW.Two.Sdk.Beta.Be.Ai.Prices;
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using static WoW.Two.Sdk.Beta.Be.Ai.Hosting.AiApiEndpointRouteBuilderExtensions;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Access;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Reports;
+using WoD.Sdk.Beta.Be.Ai.Hosting.Wire;
+using WoD.Sdk.Beta.Be.Ai.Prices;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using static WoD.Sdk.Beta.Be.Ai.Hosting.AiApiEndpointRouteBuilderExtensions;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Hosting.Endpoints;
+namespace WoD.Sdk.Beta.Be.Ai.Hosting.Endpoints;
 
 /// <summary>Maps the shared catalog: providers, use cases, prompts, labels and prices. One prompt serves every data scope,
 /// so none of these routes filters by scope.</summary>

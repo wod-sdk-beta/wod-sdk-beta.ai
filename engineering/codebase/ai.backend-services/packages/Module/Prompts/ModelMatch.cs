@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Prompts;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Prompts;
 
 /// <summary>Decides which prompt row serves a model: a row's model match is none (every model), an exact model id, or a
 /// prefix ending in <c>*</c>; the most specific fitting row wins, then the highest version.</summary>

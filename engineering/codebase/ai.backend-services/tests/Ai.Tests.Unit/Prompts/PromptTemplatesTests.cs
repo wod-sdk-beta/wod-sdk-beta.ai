@@ -1,5 +1,5 @@
 using AwesomeAssertions;
-using WoW.Two.Sdk.Beta.Be.Ai.Module.Prompts;
+using WoD.Sdk.Beta.Be.Ai.Module.Prompts;
 
 namespace Ai.Tests.Unit.Prompts;
 

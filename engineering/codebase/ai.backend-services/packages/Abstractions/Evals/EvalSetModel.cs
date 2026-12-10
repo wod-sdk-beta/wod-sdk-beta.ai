@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents an eval set: frozen inputs of one use case with their expected answers, and how to score them.</summary>
 public sealed record EvalSetModel

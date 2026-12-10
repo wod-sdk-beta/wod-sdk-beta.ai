@@ -33,24 +33,24 @@ cat > "$consumer/Consumer.csproj" <<XML
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Ai.Module" Version="$version" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Ai.Providers" Version="$version" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Ai.Client" Version="$version" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Ai.Hosting" Version="$version" />
-    <PackageReference Include="WoW2.Sdk.Beta.Be.Ai.Testing" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Ai.Module" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Ai.Providers" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Ai.Client" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Ai.Hosting" Version="$version" />
+    <PackageReference Include="WoD.Sdk.Beta.Be.Ai.Testing" Version="$version" />
   </ItemGroup>
 </Project>
 XML
 
 cat > "$consumer/Program.cs" <<CS
 using Microsoft.Extensions.DependencyInjection;
-using WoW.Two.Sdk.Beta.Be.Ai.Client;
-using WoW.Two.Sdk.Beta.Be.Ai.Hosting;
-using WoW.Two.Sdk.Beta.Be.Ai.Module;
+using WoD.Sdk.Beta.Be.Ai.Client;
+using WoD.Sdk.Beta.Be.Ai.Hosting;
+using WoD.Sdk.Beta.Be.Ai.Module;
 using Microsoft.Extensions.Configuration;
-using WoW.Two.Sdk.Beta.Be.Ai.Providers;
-using WoW.Two.Sdk.Beta.Be.Ai.Testing.Conformance;
-using WoW.Two.Sdk.Beta.Be.Ai.Testing.Providers;
+using WoD.Sdk.Beta.Be.Ai.Providers;
+using WoD.Sdk.Beta.Be.Ai.Testing.Conformance;
+using WoD.Sdk.Beta.Be.Ai.Testing.Providers;
 
 var formOne = new ServiceCollection();
 formOne.AddAiProviders(new ConfigurationBuilder().Build());

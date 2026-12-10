@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Refers to where an eval run stands: queued, running, or ended one of three ways.</summary>
 public enum EvalRunStatus

@@ -1,8 +1,8 @@
-# wow-two-sdk-beta.ai — Contract
+# wod-sdk-beta.ai — Contract
 
 *Last updated: 2026-11-18*
 
-> One broker per capability, the same in every form. Rules: wow-two-ws/conventions/development/capability-forms.md
+> One broker per capability, the same in every form. Rules: wod-ws/conventions/development/capability-forms.md
 > § Contract. The C# contract in `packages/Abstractions` is authoritative; this page is its map.
 
 ## Brokers

@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prices;
+namespace WoD.Sdk.Beta.Be.Ai.Prices;
 
 /// <summary>Keeps model prices with their history; the runner prices each attempt from the row in effect.</summary>
 public interface IModelPricesBroker

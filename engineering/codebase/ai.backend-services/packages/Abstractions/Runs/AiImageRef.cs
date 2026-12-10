@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Runs;
+namespace WoD.Sdk.Beta.Be.Ai.Runs;
 
 /// <summary>Points at one image a call sends with its prompt: a public <see cref="Uri"/>, or a <see cref="Key"/> the host's
 /// <see cref="IAiImageResolver"/> understands. A reference carries no bytes; the module resolves it when a prompt takes

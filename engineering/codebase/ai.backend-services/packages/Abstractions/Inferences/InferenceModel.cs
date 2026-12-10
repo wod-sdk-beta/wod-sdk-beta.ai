@@ -1,6 +1,6 @@
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Ai.Runs;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Inferences;
+namespace WoD.Sdk.Beta.Be.Ai.Inferences;
 
 /// <summary>Represents one model attempt as the inference log keeps it.</summary>
 public sealed record InferenceModel

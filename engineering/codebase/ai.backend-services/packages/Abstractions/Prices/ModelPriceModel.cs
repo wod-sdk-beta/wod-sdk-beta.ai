@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Prices;
+namespace WoD.Sdk.Beta.Be.Ai.Prices;
 
 /// <summary>Represents a model's price from a date on; a newer row supersedes it and history stays.</summary>
 public sealed record ModelPriceModel

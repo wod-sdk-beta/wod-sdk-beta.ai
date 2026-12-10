@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Client;
+namespace WoD.Sdk.Beta.Be.Ai.Client;
 
 /// <summary>Holds the settings of the Ai HTTP client.</summary>
 public sealed class AiClientOptions

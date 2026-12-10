@@ -1,10 +1,10 @@
 using System.Net.Http.Headers;
 using System.Security.Cryptography;
 using Microsoft.Extensions.Options;
-using WoW.Two.Sdk.Beta.Be.Ai.Runs;
-using WoW.Two.Sdk.Beta.Be.Foundation.Results;
+using WoD.Sdk.Beta.Be.Ai.Runs;
+using WoD.Sdk.Beta.Be.Foundation.Results;
 
-namespace WoW.Two.Sdk.Beta.Be.Ai.Module.Images;
+namespace WoD.Sdk.Beta.Be.Ai.Module.Images;
 
 /// <summary>Holds one resolved and checked image: its reference, its bytes with their media type, and their SHA-256.</summary>
 /// <param name="Ref">The reference it was resolved from.</param>

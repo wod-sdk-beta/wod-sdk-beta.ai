@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Providers;
+namespace WoD.Sdk.Beta.Be.Ai.Providers;
 
 /// <summary>Holds one named provider's settings, bound from <c>Ai:Providers:{name}</c>.</summary>
 public sealed class AiProviderOptions

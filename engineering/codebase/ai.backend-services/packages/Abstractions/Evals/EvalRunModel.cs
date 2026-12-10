@@ -1,4 +1,4 @@
-namespace WoW.Two.Sdk.Beta.Be.Ai.Evals;
+namespace WoD.Sdk.Beta.Be.Ai.Evals;
 
 /// <summary>Represents an eval run: which prompt and model answer a set, and where the run stands.</summary>
 public sealed record EvalRunModel
