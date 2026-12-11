@@ -1,22 +1,29 @@
-# @wod-beta/fe-ai
+# @wod-sdk-beta/fe-ai
 
 The Ai domain's UI package: the TypeScript mirror of the AI contract, small formatting helpers, and a read-only eval
 report screen. It fetches nothing; a console or product passes it the data.
 
 ```bash
-pnpm add @wod-beta/fe-ai @wod-beta/fe vue
+pnpm add @wod-sdk-beta/fe-ai @wod-sdk-beta/fe vue
+```
+
+The package lives on GitHub Packages, which reads need a `read:packages` token for. In the consumer's `.npmrc`:
+
+```ini
+@wod-sdk-beta:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${WOD_PACKAGES_TOKEN}
 ```
 
 ```ts
-import { AiConstants, type EvalReportModel } from '@wod-beta/fe-ai/contracts';
-import { formatLatency, formatMicroUsd } from '@wod-beta/fe-ai/kit';
-import { EvalReportView } from '@wod-beta/fe-ai/admin';
+import { AiConstants, type EvalReportModel } from '@wod-sdk-beta/fe-ai/contracts';
+import { formatLatency, formatMicroUsd } from '@wod-sdk-beta/fe-ai/kit';
+import { EvalReportView } from '@wod-sdk-beta/fe-ai/admin';
 ```
 
 The view is styled with Tailwind utilities on the fe sdk theme; add the package to the consumer's Tailwind sources:
 
 ```css
-@source '../../node_modules/@wod-beta/fe-ai/dist';
+@source '../../node_modules/@wod-sdk-beta/fe-ai/dist';
 ```
 
 | Export | Holds |

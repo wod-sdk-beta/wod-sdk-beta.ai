@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { InertPill, InertPillVariant, Card } from '@wod-beta/fe/presentation/display';
+import { InertPill, InertPillVariant, Card } from '@wod-sdk-beta/fe/presentation/display';
 import type { AiOutcome, EvalReportModel } from '../contracts';
 import { formatLatency, formatMicroUsd } from '../kit';
 

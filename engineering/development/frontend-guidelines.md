@@ -5,9 +5,9 @@ Defer to `wod-ws/conventions/development/frontend/`.
 ## Workspace
 
 - Frontend root: `engineering/codebase/ai.frontend-services/`; Node `24.11.0` from `.nvmrc`, `pnpm@10.33.2`.
-- `packages/fe-ai` is `@wod-beta/fe-ai`, published to npm: `./contracts` (the TypeScript mirror of the be
+- `packages/fe-ai` is `@wod-sdk-beta/fe-ai`, published to GitHub Packages: `./contracts` (the TypeScript mirror of the be
   contract), `./kit` (`formatMicroUsd`, `formatLatency`) and `./admin`
-  (`EvalReportView`, the management screens). It peers `@wod-beta/fe` at `>=0.0.n <0.1.0`, `n` the pinned
+  (`EvalReportView`, the management screens). It peers `@wod-sdk-beta/fe` at `>=0.0.n <0.1.0`, `n` the pinned
   version; `check:package` enforces it and fails when one of the three exports is missing.
 - `apps/web` is `@ai/web`, private: the console (`/`). It takes `fe-ai` by
   `workspace:*`, through its `exports` only — the way a product would; the package never imports `apps/`.

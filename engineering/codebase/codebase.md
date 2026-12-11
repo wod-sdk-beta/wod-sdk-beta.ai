@@ -33,7 +33,7 @@ The code lives in `ai.backend-services/` (.NET) and `ai.frontend-services/` (Vue
 
 ## Frontend
 
-A pnpm workspace: `packages/fe-ai` (`@wod-beta/fe-ai`, published: `./contracts` — models, routes and scopes —,
+A pnpm workspace: `packages/fe-ai` (`@wod-sdk-beta/fe-ai`, published to GitHub Packages: `./contracts` — models, routes and scopes —,
 `./kit`, `./admin`) and
 `apps/web` (the console that composes `./admin`, private). `scripts/deploy.mjs` copies `apps/web/dist/` to
 `ai.backend-services/service/Ai.Api/wwwroot/`.

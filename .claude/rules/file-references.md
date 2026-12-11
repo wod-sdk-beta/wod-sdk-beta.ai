@@ -49,5 +49,5 @@
 ### `codebase/ai.frontend-services/`
 | Project | What it is |
 |---|---|
-| `packages/fe-ai` | `@wod-beta/fe-ai`: `./contracts` mirror, `./kit` (cost and latency formatters), `./admin` (`EvalReportView`) |
+| `packages/fe-ai` | `@wod-sdk-beta/fe-ai`: `./contracts` mirror, `./kit` (cost and latency formatters), `./admin` (`EvalReportView`) |
 | `apps/web` | the console (`/`, composing `./admin`), served by `Ai.Api` |

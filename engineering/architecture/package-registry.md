@@ -13,4 +13,4 @@
 | `WoD.Sdk.Beta.Be.Ai.Hosting` | hosting | Abstractions, Providers, core, ASP.NET Core | none | 1 (any host), 2, 3 | `service/Ai.Api`; a product host that serves the API itself |
 | `WoD.Sdk.Beta.Be.Ai.Client` | forms | Abstractions, core | none | 2, 3 | products switching to the service (SCFD after the deploy) |
 | `WoD.Sdk.Beta.Be.Ai.Testing` | test kit | Abstractions, Providers, `WoD.Sdk.Beta.Be.Testing` | xunit (via be Testing) | all | test projects; `PromptsBrokerConformance`, `EvalsBrokerConformance` |
-| `@wod-beta/fe-ai` | fe | peers `@wod-beta/fe` `>=0.0.n <0.1.0`, `vue` | none | all | `apps/web`; product consoles that show eval reports |
+| `@wod-sdk-beta/fe-ai` | fe | peers `@wod-sdk-beta/fe` `>=0.0.n <0.1.0`, `vue` | none | all | `apps/web`; product consoles that show eval reports |

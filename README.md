@@ -6,16 +6,18 @@ WoD AI: routes model calls across providers with fallback, keeps prompts and the
 
 | Artifact | Registry | Line · tag | Install |
 |---|---|---|---|
-| `WoD.Sdk.Beta.Be.Ai.Abstractions` — the contract | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Abstractions --prerelease` |
-| `WoD.Sdk.Beta.Be.Ai.Providers` — named model providers and the one-attempt caller | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Providers --prerelease` |
-| `WoD.Sdk.Beta.Be.Ai.Module` — Form 1, in process | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Module --prerelease` |
-| `WoD.Sdk.Beta.Be.Ai.Hosting` — the HTTP API any host mounts (`AddAiApi`, `MapAiApi`) | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Hosting --prerelease` |
-| `WoD.Sdk.Beta.Be.Ai.Client` — Forms 2 and 3, the five brokers over HTTP | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Client --prerelease` |
-| `WoD.Sdk.Beta.Be.Ai.Testing` — scripted model caller and the prompts and evals conformance suites | nuget.org | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Testing --prerelease` |
-| `@wod-beta/fe-ai` — contract mirror, formatters, eval report view | npm | `0.0.z` · `fe-v*` | `pnpm add @wod-beta/fe-ai` |
+| `WoD.Sdk.Beta.Be.Ai.Abstractions` — the contract | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Abstractions --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Providers` — named model providers and the one-attempt caller | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Providers --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Module` — Form 1, in process | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Module --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Hosting` — the HTTP API any host mounts (`AddAiApi`, `MapAiApi`) | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Hosting --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Client` — Forms 2 and 3, the five brokers over HTTP | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Client --prerelease` |
+| `WoD.Sdk.Beta.Be.Ai.Testing` — scripted model caller and the prompts and evals conformance suites | GitHub Packages | `10.y.z-beta` · `be-v*` | `dotnet add package WoD.Sdk.Beta.Be.Ai.Testing --prerelease` |
+| `@wod-sdk-beta/fe-ai` — contract mirror, formatters, eval report view | GitHub Packages (npm) | `0.0.z` · `fe-v*` | `pnpm add @wod-sdk-beta/fe-ai` |
 | `ai` service image | GHCR | `X.Y.Z` · `v*` | `ghcr.io/wod-sdk-beta/wod-sdk-beta.ai/ai`, deployed by Wheelhouse |
 
-A product pins the family with one `AiSdkVersion` property beside `BackendSdkVersion`.
+A product pins the family with one `AiSdkVersion` property beside `BackendSdkVersion`. Both feeds need a `read:packages`
+token to read: map `@wod-sdk-beta:registry=https://npm.pkg.github.com` in `.npmrc` and the `wod-sdk-beta` source
+(`https://nuget.pkg.github.com/wod-sdk-beta/index.json`) in `NuGet.config`, as this repository does.
 
 ## Forms
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { InertPill } from '@wod-beta/fe/presentation/display';
+import { InertPill } from '@wod-sdk-beta/fe/presentation/display';
 import { useSystemStatus } from '../../../application/system/UseSystemStatus';
 
 /** Renders the console: the running app and API versions. */
