@@ -2,8 +2,9 @@
 #   job be  the NuGet family WoD.Sdk.Beta.Be.Ai.*, line 10.y.z-beta, tag be-v{version}, GitHub Packages
 #   job fe  @wod-beta/fe-ai, line 0.0.z, tag fe-v{version}, npm
 #   job unlist  a manual dispatch with `unlist` deletes versions from GitHub Packages instead (it has no unlist)
-# Each job runs only when its sources changed since its newest tag. The tag is pushed before the publish, so a failed
-# publish burns its number and never reuses it. No GitHub Release is created for a be-v or fe-v tag: the shared
+# Each job runs only when its sources changed since its newest tag; a dispatch with `force` also releases be, the
+# recovery after a failed publish. The tag is pushed before the publish, so a failed publish burns its number and never
+# reuses it. No GitHub Release is created for a be-v or fe-v tag: the shared
 # publish workflow reads the newest release as the image's base.
 #
 # GitHub Packages takes the workflow's own GITHUB_TOKEN; npm trusts this file by name through OIDC (trusted
@@ -28,6 +29,11 @@ on:
         description: 'Delete instead of publishing: a family version (10.0.3-beta) or space-separated <id>@<version> pairs'
         required: false
         default: ''
+      force:
+        description: 'Release even with no package change since the newest tag -- the recovery after a failed publish'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -59,6 +65,8 @@ jobs:
           node-version-file: engineering/codebase/ai.frontend-services/.nvmrc
       - name: Pick the lines whose sources changed since their newest tag
         id: plan
+        env:
+          FORCE: ${{ inputs.force }}
         run: |
           set -euo pipefail
           changed() { # changed <tag glob> <path>...: true without a tag yet, or when a path changed since the tag
@@ -69,6 +77,8 @@ jobs:
           }
           be=$(changed 'be-v*' "$BACKEND/packages" "$BACKEND"/Directory.*.props "$BACKEND/global.json")
           fe=$(changed 'fe-v*' "$FRONTEND/packages")
+          # force releases the be line though its sources match its newest tag: that tag came from a failed publish.
+          if [ "$FORCE" = true ]; then be=true; fi
           # npm creates a package only by hand: its first version has no trusted publisher to accept this workflow.
           # The answer is read before grep: under pipefail, `npm view | grep` takes npm's failing exit and never skips.
           if [ "$fe" = true ]; then

@@ -20,6 +20,9 @@ Release helpers `publish-packages.yml` calls; each runs from anywhere in the rep
 | `ai` image | `X.Y.Z` | `vX.Y.Z` | `publish-docker-image.yml` |
 
 - A job runs only when its sources changed since its newest tag; the tag is pushed before the publish.
+- Recovery after a failed publish: the failed run's tag burned its number and no source changed since, so `plan` skips
+  `be`; dispatch `gh workflow run publish-packages.yml -f force=true` to release the next number from the current
+  main. Never rerun the old run's job: a rerun uses that run's own workflow file.
 - Delete: `gh workflow run publish-packages.yml -f unlist=10.0.3-beta` (the family) or `-f unlist='<id>@<version> …'`;
   it publishes nothing and deletes the named versions from GitHub Packages (it has no unlist): a deleted version
   cannot be restored, and its number is burned.
