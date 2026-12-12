@@ -9,7 +9,6 @@ Release helpers `publish-packages.yml` calls; each runs from anywhere in the rep
 | `verify-release-packages.sh <dir> <version> <commit>` | one nupkg and snupkg per `packages/*` project: id, version, MIT, README, commit, assembly; be sdk floor = the `BackendSdkVersion` pin; family at one version |
 | `verify-published-packages.sh <version>` | polls GitHub Packages (`gh api` versions, `GH_TOKEN`) until every id shows the version |
 | `pack-smoke.sh <dir> <version>` | restores the packed family in a throwaway consumer and compiles both forms and the test kit |
-| `unlist-packages.sh <version> \| <id>@<version> …` | retired: unlisted on nuget.org; the workflow's delete job now deletes from GitHub Packages inline |
 
 ## Releases
 
